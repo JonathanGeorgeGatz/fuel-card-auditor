@@ -1,0 +1,9 @@
+Vehicle,Name,Fuel,TankGal,WeekendOK
+VAN-01,Transit 250 (A),regular,25,no
+VAN-02,Transit 250 (B),regular,25,no
+VAN-03,ProMaster 2500,regular,24,no
+VAN-04,Express 2500,regular,31,no
+VAN-05,Transit 350,regular,25,no
+TRK-01,F-550 service,diesel,40,yes
+TRK-02,Isuzu NPR box,diesel,30,no
+PU-01,Silverado 1500,regular,24,yes

@@ -1,0 +1,597 @@
+Date,Time,Card,Driver,Vehicle,Merchant,City,Product,Gallons,PricePerGal,Amount
+2025-09-02,14:18,6031,R. Calloway,TRK-01,CornerPump,Harlan,Diesel,24.86,4.03,100.19
+2025-09-02,15:21,2945,D. Whitfield,TRK-02,Highway 9 Fuel,Ketterman,Diesel,21.45,4.03,86.44
+2025-09-02,18:08,5903,J. Brauer,VAN-02,Gas-N-Go 7,Delmore,Unleaded,16.18,3.66,59.22
+2025-09-03,12:01,8126,S. Lindqvist,VAN-03,Gas-N-Go 7,Delmore,Unleaded,11.94,3.54,42.27
+2025-09-03,13:13,3358,A. Maretti,VAN-04,QuickFuel #214,Harlan,Unleaded,19.21,3.54,68.00
+2025-09-08,08:48,4417,T. Okafor,VAN-01,CornerPump,Harlan,Unleaded,11.91,3.49,41.57
+2025-09-08,09:24,7284,C. Prentiss,VAN-05,CornerPump,Harlan,Unleaded,23.05,3.66,84.36
+2025-09-08,12:55,5903,J. Brauer,VAN-02,Petro Plaza,Harlan,Unleaded,16.85,3.69,62.18
+2025-09-08,13:06,8126,S. Lindqvist,VAN-03,Gas-N-Go 7,Delmore,Unleaded,11.66,3.50,40.81
+2025-09-08,16:44,9170,M. Easley,PU-01,QuickFuel #214,Harlan,Unleaded,12.08,3.58,43.25
+2025-09-09,16:45,2945,D. Whitfield,TRK-02,QuickFuel #214,Harlan,Diesel,15.46,4.01,61.99
+2025-09-11,07:58,6031,R. Calloway,TRK-01,MilePost Fuel,Ravel Junction,Diesel,23.41,3.95,92.47
+2025-09-11,14:02,3358,A. Maretti,VAN-04,Highway 9 Fuel,Ketterman,Unleaded,24.30,3.49,84.81
+2025-09-11,17:16,4417,T. Okafor,VAN-01,FuelMart 112,Ketterman,Unleaded,11.92,3.48,41.48
+2025-09-15,09:44,7284,C. Prentiss,VAN-05,MilePost Fuel,Ravel Junction,Unleaded,12.06,3.55,42.81
+2025-09-15,09:46,5903,J. Brauer,VAN-02,Highway 9 Fuel,Ketterman,Unleaded,22.21,3.46,76.85
+2025-09-15,12:48,9170,M. Easley,PU-01,Gas-N-Go 7,Delmore,Unleaded,13.08,3.42,44.73
+2025-09-15,12:55,4417,T. Okafor,VAN-01,QuickFuel #214,Harlan,Unleaded,17.84,3.59,64.05
+2025-09-15,18:32,8126,S. Lindqvist,VAN-03,MilePost Fuel,Ravel Junction,Unleaded,16.43,3.44,56.52
+2025-09-16,19:43,2945,D. Whitfield,TRK-02,Petro Plaza,Harlan,Diesel,16.20,4.15,67.23
+2025-09-19,16:36,3358,A. Maretti,VAN-04,FuelMart 112,Ketterman,Unleaded,19.78,3.46,68.44
+2025-09-19,17:45,7284,C. Prentiss,VAN-05,MilePost Fuel,Ravel Junction,Unleaded,18.03,3.50,63.11
+2025-09-19,18:22,6031,R. Calloway,TRK-01,TruStop 41,Delmore,Diesel,27.34,3.95,107.99
+2025-09-22,09:10,5903,J. Brauer,VAN-02,Petro Plaza,Harlan,Unleaded,12.61,3.44,43.38
+2025-09-22,16:59,8126,S. Lindqvist,VAN-03,Highway 9 Fuel,Ketterman,Unleaded,16.28,3.43,55.84
+2025-09-22,17:03,4417,T. Okafor,VAN-01,QuickFuel #214,Harlan,Unleaded,16.49,3.50,57.71
+2025-09-22,19:30,2945,D. Whitfield,TRK-02,CornerPump,Harlan,Diesel,25.63,3.96,101.49
+2025-09-24,14:37,8126,S. Lindqvist,VAN-03,CornerPump,Harlan,Unleaded,19.40,3.45,66.93
+2025-09-24,14:52,9170,M. Easley,PU-01,TruStop 41,Delmore,Unleaded,15.45,3.51,54.23
+2025-09-25,06:56,5903,J. Brauer,VAN-02,Highway 9 Fuel,Ketterman,Unleaded,23.22,3.49,81.04
+2025-09-25,18:34,7284,C. Prentiss,VAN-05,FuelMart 112,Ketterman,Unleaded,22.08,3.49,77.06
+2025-09-29,06:08,3358,A. Maretti,VAN-04,FuelMart 112,Ketterman,Unleaded,27.26,3.58,97.59
+2025-09-29,08:54,6031,R. Calloway,TRK-01,TruStop 41,Delmore,Diesel,27.32,4.12,112.56
+2025-09-29,19:29,4417,T. Okafor,VAN-01,Highway 9 Fuel,Ketterman,Unleaded,18.03,3.47,62.56
+2025-09-30,10:48,2945,D. Whitfield,TRK-02,CornerPump,Harlan,Diesel,22.56,4.16,93.85
+2025-09-30,12:05,5903,J. Brauer,VAN-02,QuickFuel #214,Harlan,Unleaded,14.65,3.66,53.62
+2025-10-01,08:46,8126,S. Lindqvist,VAN-03,TruStop 41,Delmore,Unleaded,13.27,3.56,47.24
+2025-10-01,09:37,7284,C. Prentiss,VAN-05,CornerPump,Harlan,Unleaded,21.74,3.64,79.13
+2025-10-01,14:30,9170,M. Easley,PU-01,MilePost Fuel,Ravel Junction,Unleaded,16.30,3.56,58.03
+2025-10-02,12:01,3358,A. Maretti,VAN-04,Highway 9 Fuel,Ketterman,Unleaded,16.90,3.50,59.15
+2025-10-03,13:00,4417,T. Okafor,VAN-01,MilePost Fuel,Ravel Junction,Unleaded,17.72,3.63,64.32
+2025-10-06,07:06,7284,C. Prentiss,VAN-05,CornerPump,Harlan,Unleaded,16.94,3.51,59.46
+2025-10-06,13:16,9170,M. Easley,PU-01,Gas-N-Go 7,Delmore,Unleaded,13.04,3.47,45.25
+2025-10-06,17:43,6031,R. Calloway,TRK-01,CornerPump,Harlan,Diesel,26.54,3.94,104.57
+2025-10-06,18:20,5903,J. Brauer,VAN-02,CornerPump,Harlan,Unleaded,20.54,3.51,72.10
+2025-10-08,08:33,8126,S. Lindqvist,VAN-03,Highway 9 Fuel,Ketterman,Unleaded,12.00,3.47,41.64
+2025-10-09,07:45,7284,C. Prentiss,VAN-05,TruStop 41,Delmore,Unleaded,17.58,3.48,61.18
+2025-10-09,19:15,2945,D. Whitfield,TRK-02,Highway 9 Fuel,Ketterman,Diesel,25.18,4.04,101.73
+2025-10-10,10:41,4417,T. Okafor,VAN-01,Petro Plaza,Harlan,Unleaded,13.47,3.39,45.66
+2025-10-10,13:48,3358,A. Maretti,VAN-04,TruStop 41,Delmore,Unleaded,18.29,3.47,63.47
+2025-10-10,14:14,9170,M. Easley,PU-01,Highway 9 Fuel,Ketterman,Unleaded,21.45,3.39,72.72
+2025-10-13,08:44,6031,R. Calloway,TRK-01,Highway 9 Fuel,Ketterman,Diesel,29.28,3.99,116.83
+2025-10-13,11:14,5903,J. Brauer,VAN-02,TruStop 41,Delmore,Unleaded,14.42,3.43,49.46
+2025-10-13,19:27,8126,S. Lindqvist,VAN-03,MilePost Fuel,Ravel Junction,Unleaded,17.68,3.41,60.29
+2025-10-14,12:17,3358,A. Maretti,VAN-04,Petro Plaza,Harlan,Unleaded,25.26,3.63,91.69
+2025-10-14,13:47,9170,M. Easley,PU-01,Petro Plaza,Harlan,Unleaded,21.81,3.45,75.24
+2025-10-14,14:12,7284,C. Prentiss,VAN-05,QuickFuel #214,Harlan,Unleaded,11.34,3.44,39.01
+2025-10-16,18:54,4417,T. Okafor,VAN-01,Highway 9 Fuel,Ketterman,Unleaded,22.38,3.42,76.54
+2025-10-17,19:14,2945,D. Whitfield,TRK-02,Gas-N-Go 7,Delmore,Diesel,15.73,4.03,63.39
+2025-10-20,08:29,5903,J. Brauer,VAN-02,FuelMart 112,Ketterman,Unleaded,16.14,3.46,55.84
+2025-10-20,10:08,8126,S. Lindqvist,VAN-03,Highway 9 Fuel,Ketterman,Unleaded,21.97,3.55,77.99
+2025-10-20,13:13,3358,A. Maretti,VAN-04,FuelMart 112,Ketterman,Unleaded,24.85,3.54,87.97
+2025-10-20,18:33,9170,M. Easley,PU-01,QuickFuel #214,Harlan,Unleaded,15.23,3.58,54.52
+2025-10-21,08:02,2945,D. Whitfield,TRK-02,MilePost Fuel,Ravel Junction,Diesel,20.31,4.05,82.26
+2025-10-21,17:57,7284,C. Prentiss,VAN-05,Gas-N-Go 7,Delmore,Unleaded,15.44,3.60,55.58
+2025-10-22,10:30,4417,T. Okafor,VAN-01,Gas-N-Go 7,Delmore,Unleaded,21.65,3.61,78.16
+2025-10-22,10:30,6031,R. Calloway,TRK-01,FuelMart 112,Ketterman,Diesel,31.03,3.94,122.26
+2025-10-23,11:34,3358,A. Maretti,VAN-04,Gas-N-Go 7,Delmore,Unleaded,18.35,3.58,65.69
+2025-10-23,18:46,9170,M. Easley,PU-01,MilePost Fuel,Ravel Junction,Unleaded,20.33,3.64,74.00
+2025-10-27,09:02,2945,D. Whitfield,TRK-02,CornerPump,Harlan,Diesel,24.45,4.08,99.76
+2025-10-27,09:51,8126,S. Lindqvist,VAN-03,Petro Plaza,Harlan,Unleaded,21.35,3.58,76.43
+2025-10-27,11:49,5903,J. Brauer,VAN-02,Petro Plaza,Harlan,Unleaded,20.38,3.38,68.88
+2025-10-27,12:27,6031,R. Calloway,TRK-01,Gas-N-Go 7,Delmore,Diesel,36.95,3.92,144.84
+2025-10-28,15:53,7284,C. Prentiss,VAN-05,QuickFuel #214,Harlan,Unleaded,19.46,3.53,68.69
+2025-10-28,16:25,9170,M. Easley,PU-01,QuickFuel #214,Harlan,Unleaded,20.01,3.54,70.84
+2025-10-29,13:24,4417,T. Okafor,VAN-01,Highway 9 Fuel,Ketterman,Unleaded,14.37,3.59,51.59
+2025-10-31,08:48,2945,D. Whitfield,TRK-02,MilePost Fuel,Ravel Junction,Diesel,21.63,3.95,85.44
+2025-10-31,17:28,6031,R. Calloway,TRK-01,FuelMart 112,Ketterman,Diesel,35.64,3.92,139.71
+2025-11-03,11:42,7284,C. Prentiss,VAN-05,Gas-N-Go 7,Delmore,Unleaded,16.05,3.47,55.69
+2025-11-03,14:22,5903,J. Brauer,VAN-02,CornerPump,Harlan,Unleaded,20.38,3.60,73.37
+2025-11-03,18:51,8126,S. Lindqvist,VAN-03,FuelMart 112,Ketterman,Unleaded,15.30,3.56,54.47
+2025-11-03,19:54,3358,A. Maretti,VAN-04,Gas-N-Go 7,Delmore,Unleaded,26.68,3.63,96.85
+2025-11-04,14:54,4417,T. Okafor,VAN-01,FuelMart 112,Ketterman,Unleaded,13.04,3.53,46.03
+2025-11-05,09:40,2945,D. Whitfield,TRK-02,Gas-N-Go 7,Delmore,Diesel,21.38,3.85,82.31
+2025-11-06,09:00,6031,R. Calloway,TRK-01,TruStop 41,Delmore,Diesel,26.88,3.83,102.95
+2025-11-06,11:15,9170,M. Easley,PU-01,MilePost Fuel,Ravel Junction,Unleaded,13.38,3.60,48.17
+2025-11-07,13:49,3358,A. Maretti,VAN-04,Petro Plaza,Harlan,Unleaded,28.70,3.44,98.73
+2025-11-07,16:47,7284,C. Prentiss,VAN-05,QuickFuel #214,Harlan,Unleaded,18.94,3.46,65.53
+2025-11-07,17:24,7284,C. Prentiss,VAN-05,Gas-N-Go 7,Delmore,Unleaded,12.83,3.60,46.19
+2025-11-07,17:44,7284,C. Prentiss,VAN-05,MilePost Fuel,Ravel Junction,Unleaded,20.08,3.52,70.68
+2025-11-10,13:39,8126,S. Lindqvist,VAN-03,Gas-N-Go 7,Delmore,Unleaded,17.22,3.68,63.37
+2025-11-10,18:08,5903,J. Brauer,VAN-02,CornerPump,Harlan,Unleaded,17.46,3.62,63.21
+2025-11-10,18:19,4417,T. Okafor,VAN-01,QuickFuel #214,Harlan,Unleaded,14.66,3.55,52.04
+2025-11-12,18:43,3358,A. Maretti,VAN-04,FuelMart 112,Ketterman,Unleaded,27.52,3.48,95.77
+2025-11-13,11:21,8126,S. Lindqvist,VAN-03,MilePost Fuel,Ravel Junction,Unleaded,19.37,3.70,71.67
+2025-11-13,12:58,9170,M. Easley,PU-01,TruStop 41,Delmore,Unleaded,13.11,3.69,48.38
+2025-11-13,14:12,7284,C. Prentiss,VAN-05,TruStop 41,Delmore,Unleaded,17.41,3.68,64.07
+2025-11-13,14:16,2945,D. Whitfield,TRK-02,FuelMart 112,Ketterman,Diesel,27.05,3.96,107.12
+2026-02-30,10:15,4417,T. Okafor,VAN-01,Petro Plaza,Harlan,Unleaded,14.20,3.61,51.26
+2025-11-14,07:17,4417,T. Okafor,VAN-01,QuickFuel #214,Harlan,Unleaded,22.33,3.53,78.82
+2025-11-14,15:19,6031,R. Calloway,TRK-01,MilePost Fuel,Ravel Junction,Diesel,35.73,4.02,143.63
+2025-11-16,10:13,4417,T. Okafor,VAN-01,FuelMart 112,Ketterman,Unleaded,20.45,3.65,74.64
+2025-11-17,15:20,2945,D. Whitfield,TRK-02,FuelMart 112,Ketterman,Diesel,15.40,4.00,61.60
+2025-11-17,18:23,5903,J. Brauer,VAN-02,QuickFuel #214,Harlan,Unleaded,13.46,3.62,48.73
+2025-11-18,12:39,4417,T. Okafor,VAN-01,TruStop 41,Delmore,Unleaded,17.56,3.70,64.97
+2025-11-19,07:54,7284,C. Prentiss,VAN-05,CornerPump,Harlan,Unleaded,20.79,3.59,74.64
+2025-11-19,18:23,3358,A. Maretti,VAN-04,FuelMart 112,Ketterman,Unleaded,21.19,3.57,75.65
+2025-11-20,07:13,8126,S. Lindqvist,VAN-03,QuickFuel #214,Harlan,Unleaded,17.46,3.71,64.78
+2025-11-21,11:26,2945,D. Whitfield,TRK-02,Petro Plaza,Harlan,Diesel,16.51,3.92,64.72
+2025-11-24,16:17,6031,R. Calloway,TRK-01,Petro Plaza,Harlan,Diesel,31.43,3.96,124.46
+2025-11-24,17:46,9170,M. Easley,PU-01,CornerPump,Harlan,Unleaded,16.25,3.80,61.75
+2025-11-25,16:33,5903,J. Brauer,VAN-02,MilePost Fuel,Ravel Junction,Unleaded,12.07,3.60,43.45
+2025-11-26,08:42,8126,S. Lindqvist,VAN-03,Highway 9 Fuel,Ketterman,Unleaded,20.44,3.79,77.47
+2025-11-27,07:09,4417,T. Okafor,VAN-01,FuelMart 112,Ketterman,Unleaded,19.80,3.71,73.46
+2025-11-28,06:10,7284,C. Prentiss,VAN-05,Highway 9 Fuel,Ketterman,Unleaded,14.42,3.75,54.08
+2025-11-28,06:35,3358,A. Maretti,VAN-04,Petro Plaza,Harlan,Unleaded,19.11,3.79,72.43
+2025-12-01,07:10,4417,T. Okafor,VAN-01,CornerPump,Harlan,Unleaded,17.17,3.60,61.81
+2025-12-01,11:50,2945,D. Whitfield,TRK-02,QuickFuel #214,Harlan,Diesel,27.36,3.85,105.34
+2025-12-01,14:06,9170,M. Easley,PU-01,QuickFuel #214,Harlan,Unleaded,12.67,3.68,46.63
+2025-12-01,18:09,6031,R. Calloway,TRK-01,MilePost Fuel,Ravel Junction,Diesel,26.69,3.85,102.76
+2025-12-02,07:28,8126,S. Lindqvist,VAN-03,Highway 9 Fuel,Ketterman,Unleaded,16.86,3.66,61.71
+2025-12-03,13:38,5903,J. Brauer,VAN-02,TruStop 41,Delmore,Unleaded,20.48,3.55,72.70
+2025-12-04,07:57,3358,A. Maretti,VAN-04,FuelMart 112,Ketterman,Unleaded,19.87,3.59,71.33
+2025-12-04,09:37,7284,C. Prentiss,VAN-05,Highway 9 Fuel,Ketterman,Unleaded,15.65,3.61,56.50
+2025-12-08,06:56,6031,R. Calloway,TRK-01,CornerPump,Harlan,Diesel,31.82,4.05,128.87
+2025-12-08,09:13,9170,M. Easley,PU-01,Highway 9 Fuel,Ketterman,Unleaded,22.28,3.59,79.99
+2025-12-08,14:57,2945,D. Whitfield,TRK-02,FuelMart 112,Ketterman,Diesel,18.55,4.01,74.39
+2025-12-08,19:07,4417,T. Okafor,VAN-01,Petro Plaza,Harlan,Unleaded,22.60,3.71,83.85
+2025-12-09,11:05,3358,A. Maretti,VAN-04,FuelMart 112,Ketterman,Unleaded,24.99,3.67,91.71
+2025-12-10,16:20,5903,J. Brauer,VAN-02,Highway 9 Fuel,Ketterman,Unleaded,17.38,3.56,61.87
+2025-12-10,16:56,6031,R. Calloway,TRK-01,FuelMart 112,Ketterman,Diesel,21.89,4.00,87.56
+2025-12-11,07:48,8126,S. Lindqvist,VAN-03,TruStop 41,Delmore,Unleaded,10.90,3.54,38.59
+2025-12-11,10:40,9170,M. Easley,PU-01,FuelMart 112,Ketterman,Unleaded,16.62,3.57,59.33
+2025-12-12,08:59,5903,J. Brauer,VAN-02,MilePost Fuel,Ravel Junction,Premium,15.41,4.38,67.50
+2025-12-15,08:45,3358,A. Maretti,VAN-04,TruStop 41,Delmore,Unleaded,20.69,3.82,79.04
+2025-12-15,09:51,4417,T. Okafor,VAN-01,Highway 9 Fuel,Ketterman,Unleaded,20.38,3.83,78.06
+2025-12-15,15:07,7284,C. Prentiss,VAN-05,Highway 9 Fuel,Ketterman,Unleaded,19.47,3.81,74.18
+2025-12-15,15:11,2945,D. Whitfield,TRK-02,TruStop 41,Delmore,Diesel,24.29,3.95,95.95
+2025-12-16,19:02,5903,J. Brauer,VAN-02,FuelMart 112,Ketterman,Unleaded,11.97,3.63,43.45
+2025-12-17,11:08,9170,M. Easley,PU-01,Gas-N-Go 7,Delmore,Unleaded,13.18,3.81,50.22
+2025-12-19,11:18,6031,R. Calloway,TRK-01,FuelMart 112,Ketterman,Diesel,31.38,3.96,124.26
+2025-12-22,06:33,8126,S. Lindqvist,VAN-03,MilePost Fuel,Ravel Junction,Unleaded,17.12,3.79,64.88
+2025-12-22,10:00,3358,A. Maretti,VAN-04,CornerPump,Harlan,Unleaded,18.99,3.84,72.92
+2025-12-22,10:04,7284,C. Prentiss,VAN-05,TruStop 41,Delmore,Unleaded,20.56,3.72,76.48
+2025-12-22,16:26,5903,J. Brauer,VAN-02,CornerPump,Harlan,Unleaded,22.51,3.68,82.84
+2025-12-22,17:24,2945,D. Whitfield,TRK-02,CornerPump,Harlan,Diesel,16.12,3.93,63.35
+2025-12-22,18:51,9170,M. Easley,PU-01,QuickFuel #214,Harlan,Unleaded,17.43,3.88,67.63
+2025-12-22,19:25,4417,T. Okafor,VAN-01,QuickFuel #214,Harlan,Unleaded,19.01,3.89,73.95
+2025-12-23,16:50,6031,R. Calloway,TRK-01,FuelMart 112,Ketterman,Diesel,32.65,3.90,127.33
+2025-12-26,07:18,8126,S. Lindqvist,VAN-03,Gas-N-Go 7,Delmore,Unleaded,11.06,3.88,42.91
+2025-12-26,16:08,7284,C. Prentiss,VAN-05,CornerPump,Harlan,Unleaded,19.10,3.90,74.49
+2025-12-26,16:58,7284,C. Prentiss,VAN-05,CornerPump,Harlan,Unleaded,13.31,3.86,51.38
+2025-12-29,11:49,2945,D. Whitfield,TRK-02,Gas-N-Go 7,Delmore,Diesel,16.74,4.06,67.96
+2025-12-29,14:13,7284,C. Prentiss,VAN-05,MilePost Fuel,Ravel Junction,Unleaded,15.96,3.75,59.85
+2025-12-29,16:35,4417,T. Okafor,VAN-01,TruStop 41,Delmore,Unleaded,17.78,3.80,67.56
+2025-12-29,19:30,5903,J. Brauer,VAN-02,QuickFuel #214,Harlan,Unleaded,18.98,3.79,71.93
+2025-12-30,07:41,3358,A. Maretti,VAN-04,CornerPump,Harlan,Unleaded,22.72,3.89,88.38
+2025-12-30,13:02,9170,M. Easley,PU-01,MilePost Fuel,Ravel Junction,Unleaded,20.14,3.82,76.93
+2025-12-30,17:34,6031,R. Calloway,TRK-01,Petro Plaza,Harlan,Diesel,34.02,3.92,133.36
+2026-01-01,16:23,8126,S. Lindqvist,VAN-03,QuickFuel #214,Harlan,Unleaded,13.47,3.86,51.99
+2026-01-05,06:24,5903,J. Brauer,VAN-02,FuelMart 112,Ketterman,Unleaded,15.22,3.64,55.40
+2026-01-05,06:25,4417,T. Okafor,VAN-01,QuickFuel #214,Harlan,Unleaded,19.95,3.64,72.62
+2026-01-05,06:28,6031,R. Calloway,TRK-01,QuickFuel #214,Harlan,Diesel,21.86,3.88,84.82
+2026-01-05,10:50,7284,C. Prentiss,VAN-05,Highway 9 Fuel,Ketterman,Unleaded,12.60,3.77,47.50
+2026-01-05,15:45,2945,D. Whitfield,TRK-02,CornerPump,Harlan,Diesel,14.81,3.81,56.43
+2026-01-06,07:55,9170,M. Easley,PU-01,Petro Plaza,Harlan,Unleaded,16.72,3.79,63.37
+2026-01-06,11:06,3358,A. Maretti,VAN-04,CornerPump,Harlan,Unleaded,17.82,3.79,67.54
+2026-01-07,11:22,8126,S. Lindqvist,VAN-03,MilePost Fuel,Ravel Junction,Unleaded,14.16,3.76,53.24
+2026-01-08,13:05,4417,T. Okafor,VAN-01,QuickFuel #214,Harlan,Unleaded,15.82,3.71,58.69
+2026-01-12,06:28,9170,M. Easley,PU-01,Petro Plaza,Harlan,Unleaded,18.76,3.87,72.60
+2026-01-12,09:54,5903,J. Brauer,VAN-02,TruStop 41,Delmore,Unleaded,19.37,3.81,73.80
+2026-01-12,10:12,7284,C. Prentiss,VAN-05,Highway 9 Fuel,Ketterman,Unleaded,12.47,3.87,48.26
+2026-01-12,16:46,3358,A. Maretti,VAN-04,Highway 9 Fuel,Ketterman,Unleaded,23.31,3.78,88.11
+2026-01-12,16:54,2945,D. Whitfield,TRK-02,QuickFuel #214,Harlan,Diesel,14.55,3.85,56.02
+2026-01-12,18:21,6031,R. Calloway,TRK-01,Highway 9 Fuel,Ketterman,Diesel,34.14,3.76,128.37
+2026-01-12,18:51,4417,T. Okafor,VAN-01,QuickFuel #214,Harlan,Unleaded,16.79,3.76,63.13
+2026-01-14,12:01,8126,S. Lindqvist,VAN-03,Petro Plaza,Harlan,Unleaded,13.93,3.79,52.79
+2026-01-15,14:21,7284,C. Prentiss,VAN-05,QuickFuel #214,Harlan,Unleaded,21.33,3.87,82.55
+2026-01-16,18:20,6031,R. Calloway,TRK-01,MilePost Fuel,Ravel Junction,Diesel,31.88,3.92,124.97
+2026-01-19,14:19,9170,M. Easley,PU-01,MilePost Fuel,Ravel Junction,Unleaded,14.26,3.59,51.19
+2026-01-19,18:40,3358,A. Maretti,VAN-04,Petro Plaza,Harlan,Unleaded,28.53,3.55,101.28
+2026-01-19,19:07,5903,J. Brauer,VAN-02,TruStop 41,Delmore,Unleaded,22.77,3.58,81.52
+2026-01-20,12:11,6031,R. Calloway,TRK-01,Petro Plaza,Harlan,Diesel,30.28,3.76,113.85
+2026-01-21,13:53,4417,T. Okafor,VAN-01,Gas-N-Go 7,Delmore,Unleaded,22.55,3.75,84.56
+2026-01-21,14:15,7284,C. Prentiss,VAN-05,CornerPump,Harlan,Unleaded,15.33,3.73,57.18
+2026-01-21,18:14,2945,D. Whitfield,TRK-02,Gas-N-Go 7,Delmore,Diesel,18.30,3.91,71.55
+2026-01-22,08:51,8126,S. Lindqvist,VAN-03,TruStop 41,Delmore,Unleaded,11.51,3.74,43.05
+2026-01-23,06:33,5903,J. Brauer,VAN-02,MilePost Fuel,Ravel Junction,Premium,13.83,4.36,60.30
+2026-01-26,18:23,5903,J. Brauer,VAN-02,CornerPump,Harlan,Unleaded,19.56,3.81,74.52
+2026-01-26,19:18,3358,A. Maretti,VAN-04,Gas-N-Go 7,Delmore,Unleaded,27.98,3.67,102.69
+2026-01-27,11:26,2945,D. Whitfield,TRK-02,QuickFuel #214,Harlan,Diesel,17.02,3.92,66.72
+2026-01-27,14:52,6031,R. Calloway,TRK-01,QuickFuel #214,Harlan,Diesel,19.33,3.90,75.39
+2026-01-27,16:40,9170,M. Easley,PU-01,QuickFuel #214,Harlan,Unleaded,17.43,3.85,67.11
+2026-01-29,14:21,4417,T. Okafor,VAN-01,MilePost Fuel,Ravel Junction,Unleaded,17.75,3.84,68.16
+2026-01-30,12:27,7284,C. Prentiss,VAN-05,Gas-N-Go 7,Delmore,Unleaded,19.18,3.72,71.35
+2026-01-30,15:36,8126,S. Lindqvist,VAN-03,Gas-N-Go 7,Delmore,Unleaded,19.81,3.79,75.08
+2026-02-02,06:05,6031,R. Calloway,TRK-01,CornerPump,Harlan,Diesel,27.91,3.72,103.83
+2026-07-03,09:50,6031,R. Calloway,TRK-01,TruStop 41,Delmore,Diesel,-12.00,5.10,-61.20
+2026-02-02,08:20,3358,A. Maretti,VAN-04,Petro Plaza,Harlan,Unleaded,14.49,3.75,54.34
+2026-02-02,19:53,2945,D. Whitfield,TRK-02,MilePost Fuel,Ravel Junction,Diesel,21.04,3.88,81.64
+2026-02-03,16:47,5903,J. Brauer,VAN-02,MilePost Fuel,Ravel Junction,Unleaded,12.35,3.84,47.42
+2026-02-04,11:30,8126,S. Lindqvist,VAN-03,Highway 9 Fuel,Ketterman,Unleaded,11.06,3.71,41.03
+2026-02-04,15:25,9170,M. Easley,PU-01,TruStop 41,Delmore,Unleaded,21.93,3.63,79.61
+2026-02-05,07:33,4417,T. Okafor,VAN-01,MilePost Fuel,Ravel Junction,Unleaded,16.96,3.75,63.60
+2026-02-05,15:57,6031,R. Calloway,TRK-01,Gas-N-Go 7,Delmore,Diesel,25.55,3.84,98.11
+2026-02-08,13:20,5903,J. Brauer,VAN-02,MilePost Fuel,Ravel Junction,Unleaded,17.90,3.67,65.69
+2026-02-09,11:25,7284,C. Prentiss,VAN-05,TruStop 41,Delmore,Unleaded,20.53,3.70,75.96
+2026-02-09,12:09,5903,J. Brauer,VAN-02,MilePost Fuel,Ravel Junction,Unleaded,13.65,3.77,51.46
+2026-02-09,12:59,8126,S. Lindqvist,VAN-03,QuickFuel #214,Harlan,Unleaded,11.71,3.65,42.74
+2026-02-09,14:10,2945,D. Whitfield,TRK-02,FuelMart 112,Ketterman,Diesel,13.76,3.91,53.80
+2026-02-09,16:42,6031,R. Calloway,TRK-01,TruStop 41,Delmore,Diesel,33.69,3.90,131.39
+2026-02-10,17:57,3358,A. Maretti,VAN-04,Petro Plaza,Harlan,Unleaded,14.88,3.83,56.99
+2026-02-11,08:10,4417,T. Okafor,VAN-01,TruStop 41,Delmore,Unleaded,15.20,3.83,58.22
+2026-02-11,09:05,9170,M. Easley,PU-01,TruStop 41,Delmore,Unleaded,20.54,3.79,77.85
+2026-02-11,10:43,4417,T. Okafor,VAN-01,FuelMart 112,Ketterman,Unleaded,14.52,3.72,54.01
+2026-02-11,11:25,4417,T. Okafor,VAN-01,TruStop 41,Delmore,Unleaded,12.40,3.79,47.00
+2026-02-13,16:14,2945,D. Whitfield,TRK-02,QuickFuel #214,Harlan,Diesel,23.17,3.81,88.28
+2026-02-13,17:25,7284,C. Prentiss,VAN-05,MilePost Fuel,Ravel Junction,Unleaded,18.60,3.81,70.87
+2026-02-13,18:32,7284,C. Prentiss,VAN-05,FuelMart 112,Ketterman,Unleaded,13.94,3.76,52.41
+2026-02-16,09:15,8126,S. Lindqvist,VAN-03,QuickFuel #214,Harlan,Unleaded,22.01,3.88,85.40
+2026-02-16,09:23,6031,R. Calloway,TRK-01,Petro Plaza,Harlan,Diesel,24.46,3.82,93.44
+2026-02-16,11:05,9170,M. Easley,PU-01,CornerPump,Harlan,Unleaded,20.64,3.79,78.23
+2026-02-16,14:08,5903,J. Brauer,VAN-02,TruStop 41,Delmore,Unleaded,20.01,3.79,75.84
+2026-02-16,16:27,7284,C. Prentiss,VAN-05,QuickFuel #214,Harlan,Unleaded,21.84,3.78,82.56
+2026-02-18,10:57,4417,T. Okafor,VAN-01,MilePost Fuel,Ravel Junction,Unleaded,12.09,3.88,46.91
+2026-02-18,18:12,3358,A. Maretti,VAN-04,Highway 9 Fuel,Ketterman,Unleaded,21.40,3.90,83.46
+2026-02-23,06:03,6031,R. Calloway,TRK-01,Petro Plaza,Harlan,Diesel,24.12,3.82,92.14
+2026-02-23,06:08,7284,C. Prentiss,VAN-05,Gas-N-Go 7,Delmore,Unleaded,12.50,3.94,49.25
+2026-02-23,13:43,2945,D. Whitfield,TRK-02,FuelMart 112,Ketterman,Diesel,18.77,3.95,74.14
+2026-02-23,16:05,3358,A. Maretti,VAN-04,TruStop 41,Delmore,Unleaded,25.45,3.76,95.69
+2026-02-24,11:16,8126,S. Lindqvist,VAN-03,Gas-N-Go 7,Delmore,Unleaded,16.64,3.77,62.73
+2026-02-24,14:58,5903,J. Brauer,VAN-02,QuickFuel #214,Harlan,Unleaded,12.92,3.82,49.35
+2026-02-25,11:53,9170,M. Easley,PU-01,Highway 9 Fuel,Ketterman,Unleaded,22.26,3.93,87.48
+2026-02-26,08:25,6031,R. Calloway,TRK-01,CornerPump,Harlan,Diesel,19.77,3.87,76.51
+2026-02-26,17:08,2945,D. Whitfield,TRK-02,MilePost Fuel,Ravel Junction,Diesel,14.91,3.76,56.06
+2026-02-27,11:43,5903,J. Brauer,VAN-02,MilePost Fuel,Ravel Junction,Premium,14.75,4.38,64.61
+2026-02-27,17:17,4417,T. Okafor,VAN-01,MilePost Fuel,Ravel Junction,Unleaded,15.90,3.83,60.90
+2026-03-02,06:46,7284,C. Prentiss,VAN-05,MilePost Fuel,Ravel Junction,Unleaded,19.35,3.85,74.50
+2026-03-02,09:14,8126,S. Lindqvist,VAN-03,Highway 9 Fuel,Ketterman,Unleaded,14.70,3.90,57.33
+2026-03-02,12:25,5903,J. Brauer,VAN-02,CornerPump,Harlan,Unleaded,17.33,3.75,64.99
+2026-03-03,08:33,3358,A. Maretti,VAN-04,CornerPump,Harlan,Unleaded,27.67,3.90,107.91
+2026-03-03,18:27,6031,R. Calloway,TRK-01,Petro Plaza,Harlan,Diesel,28.77,3.96,113.93
+2026-03-05,06:10,8126,S. Lindqvist,VAN-03,Petro Plaza,Harlan,Unleaded,14.25,3.90,55.57
+2026-03-06,09:22,5903,J. Brauer,VAN-02,Gas-N-Go 7,Delmore,Unleaded,13.46,3.78,50.88
+2026-03-06,10:12,4417,T. Okafor,VAN-01,CornerPump,Harlan,Unleaded,20.62,3.91,80.62
+2026-03-06,10:45,4417,T. Okafor,VAN-01,CornerPump,Harlan,Midgrade,12.91,4.21,54.35
+2026-03-06,17:34,9170,M. Easley,PU-01,Highway 9 Fuel,Ketterman,Unleaded,19.17,3.85,73.80
+2026-03-09,12:45,7284,C. Prentiss,VAN-05,FuelMart 112,Ketterman,Unleaded,20.02,3.74,74.87
+2026-03-09,15:15,2945,D. Whitfield,TRK-02,QuickFuel #214,Harlan,Diesel,25.30,3.89,98.42
+2026-03-09,16:56,3358,A. Maretti,VAN-04,QuickFuel #214,Harlan,Unleaded,26.61,3.75,99.79
+2026-03-09,18:21,6031,R. Calloway,TRK-01,Gas-N-Go 7,Delmore,Diesel,23.44,3.86,90.48
+2026-03-10,12:40,5903,J. Brauer,VAN-02,Gas-N-Go 7,Delmore,Unleaded,13.48,3.75,50.55
+2026-03-11,07:08,2945,D. Whitfield,TRK-02,Highway 9 Fuel,Ketterman,Diesel,15.30,4.01,61.35
+2026-03-12,19:14,8126,S. Lindqvist,VAN-03,CornerPump,Harlan,Unleaded,16.87,3.88,65.46
+2026-03-13,11:03,9170,M. Easley,PU-01,TruStop 41,Delmore,Unleaded,13.34,3.82,50.96
+2026-03-16,12:06,5903,J. Brauer,VAN-02,TruStop 41,Delmore,Unleaded,21.88,3.80,83.14
+2026-03-16,14:30,3358,A. Maretti,VAN-04,Highway 9 Fuel,Ketterman,Unleaded,21.36,3.72,79.46
+2026-03-16,16:38,6031,R. Calloway,TRK-01,Petro Plaza,Harlan,Diesel,33.37,3.94,131.48
+2026-03-16,19:50,4417,T. Okafor,VAN-01,Petro Plaza,Harlan,Unleaded,21.84,3.78,82.56
+2026-03-18,15:03,7284,C. Prentiss,VAN-05,CornerPump,Harlan,Unleaded,18.20,3.79,68.98
+2026-03-19,18:55,2945,D. Whitfield,TRK-02,MilePost Fuel,Ravel Junction,Diesel,18.30,3.95,72.29
+2026-03-19,23:41,3358,A. Maretti,VAN-04,FuelMart 112,Ketterman,Unleaded,22.30,3.79,84.52
+2026-03-20,05:52,3358,A. Maretti,VAN-04,TruStop 41,Delmore,Unleaded,17.10,3.69,63.10
+2026-03-23,12:35,9170,M. Easley,PU-01,TruStop 41,Delmore,Unleaded,14.48,3.78,54.73
+2026-03-23,17:01,3358,A. Maretti,VAN-04,Petro Plaza,Harlan,Unleaded,27.86,3.78,105.31
+2026-03-23,17:21,4417,T. Okafor,VAN-01,CornerPump,Harlan,Unleaded,18.27,3.84,70.16
+2026-03-23,17:48,8126,S. Lindqvist,VAN-03,FuelMart 112,Ketterman,Unleaded,14.19,3.65,51.79
+2026-03-23,18:28,6031,R. Calloway,TRK-01,CornerPump,Harlan,Diesel,30.31,4.01,121.54
+2026-03-24,10:02,5903,J. Brauer,VAN-02,Petro Plaza,Harlan,Unleaded,16.36,3.77,61.68
+2026-03-25,16:44,8126,S. Lindqvist,VAN-03,QuickFuel #214,Harlan,Unleaded,17.63,3.70,65.23
+2026-03-25,17:36,6031,R. Calloway,TRK-01,FuelMart 112,Ketterman,Diesel,29.76,3.92,116.66
+2026-03-26,10:00,2945,D. Whitfield,TRK-02,TruStop 41,Delmore,Diesel,24.44,3.97,97.03
+2026-03-26,13:27,4417,T. Okafor,VAN-01,Gas-N-Go 7,Delmore,Unleaded,18.46,3.72,68.67
+2026-03-27,11:50,7284,C. Prentiss,VAN-05,FuelMart 112,Ketterman,Unleaded,11.47,3.84,44.04
+2026-03-27,17:16,7284,C. Prentiss,VAN-05,Highway 9 Fuel,Ketterman,Unleaded,19.37,3.69,71.48
+2026-03-27,18:16,7284,C. Prentiss,VAN-05,Highway 9 Fuel,Ketterman,Unleaded,13.55,3.75,50.81
+2026-03-30,06:27,8126,S. Lindqvist,VAN-03,FuelMart 112,Ketterman,Unleaded,17.87,3.86,68.98
+2026-03-30,07:41,9170,M. Easley,PU-01,QuickFuel #214,Harlan,Unleaded,22.00,3.89,85.58
+2026-03-30,12:11,3358,A. Maretti,VAN-04,FuelMart 112,Ketterman,Unleaded,17.72,3.83,67.87
+2026-03-30,12:33,5903,J. Brauer,VAN-02,MilePost Fuel,Ravel Junction,Unleaded,13.51,3.77,50.93
+2026-03-31,13:40,4417,T. Okafor,VAN-01,CornerPump,Harlan,Unleaded,19.71,3.75,73.91
+2026-03-31,15:36,2945,D. Whitfield,TRK-02,Petro Plaza,Harlan,Diesel,24.71,4.20,103.78
+2026-04-02,07:39,6031,R. Calloway,TRK-01,Gas-N-Go 7,Delmore,Diesel,32.12,4.16,133.62
+2026-04-02,09:05,5903,J. Brauer,VAN-02,Highway 9 Fuel,Ketterman,Unleaded,23.07,3.90,89.97
+2026-04-03,06:54,3358,A. Maretti,VAN-04,MilePost Fuel,Ravel Junction,Unleaded,14.10,3.82,53.86
+2026-04-03,08:06,7284,C. Prentiss,VAN-05,Petro Plaza,Harlan,Unleaded,18.64,3.72,69.34
+2026-04-03,12:15,8126,S. Lindqvist,VAN-03,Petro Plaza,Harlan,Unleaded,16.17,3.89,62.90
+2026-04-06,14:37,2945,D. Whitfield,TRK-02,Petro Plaza,Harlan,Diesel,24.54,4.27,104.79
+2026-04-06,18:11,9170,M. Easley,PU-01,FuelMart 112,Ketterman,Unleaded,13.73,3.77,51.76
+2026-04-06,18:36,4417,T. Okafor,VAN-01,Gas-N-Go 7,Delmore,Unleaded,22.30,3.91,87.19
+2026-04-07,08:56,3358,A. Maretti,VAN-04,TruStop 41,Delmore,Unleaded,17.51,3.94,68.99
+2026-04-07,15:03,7284,C. Prentiss,VAN-05,FuelMart 112,Ketterman,Unleaded,13.45,3.88,52.19
+2026-04-08,13:02,3358,A. Maretti,VAN-04,Highway 9 Fuel,Ketterman,Unleaded,12.10,6.87,83.13
+2026-04-09,14:57,6031,R. Calloway,TRK-01,QuickFuel #214,Harlan,Diesel,24.98,4.10,102.42
+2026-04-13,11:48,8126,S. Lindqvist,VAN-03,CornerPump,Harlan,Unleaded,12.06,3.91,47.15
+2026-04-13,12:15,5903,J. Brauer,VAN-02,Highway 9 Fuel,Ketterman,Unleaded,17.16,3.80,65.21
+2026-05-02,14:33,1502,floater,VAN-09,Gas-N-Go 7,Delmore,Unleaded,13.00,3.72,48.36
+2026-04-13,14:47,2945,D. Whitfield,TRK-02,Highway 9 Fuel,Ketterman,Diesel,23.18,4.29,99.44
+2026-04-13,16:37,7284,C. Prentiss,VAN-05,QuickFuel #214,Harlan,Unleaded,17.50,3.91,68.42
+2026-04-13,19:24,4417,T. Okafor,VAN-01,MilePost Fuel,Ravel Junction,Unleaded,17.90,3.83,68.56
+2026-04-15,07:49,9170,M. Easley,PU-01,Highway 9 Fuel,Ketterman,Unleaded,21.35,3.95,84.33
+2026-04-15,08:03,3358,A. Maretti,VAN-04,QuickFuel #214,Harlan,Unleaded,26.70,3.83,102.26
+2026-04-15,09:39,4417,T. Okafor,VAN-01,Highway 9 Fuel,Ketterman,Unleaded,14.76,3.80,56.09
+2026-04-15,13:21,8126,S. Lindqvist,VAN-03,TruStop 41,Delmore,Unleaded,17.13,3.90,66.81
+2026-04-15,16:10,7284,C. Prentiss,VAN-05,CornerPump,Harlan,Unleaded,19.30,3.84,74.11
+2026-04-17,06:59,6031,R. Calloway,TRK-01,CornerPump,Harlan,Diesel,35.32,4.31,152.23
+2026-04-17,09:04,7284,C. Prentiss,VAN-05,CornerPump,Harlan,Premium,13.09,4.45,58.25
+2026-04-20,07:45,5903,J. Brauer,VAN-02,MilePost Fuel,Ravel Junction,Unleaded,12.20,3.88,47.34
+2026-04-20,08:05,2945,D. Whitfield,TRK-02,QuickFuel #214,Harlan,Diesel,15.24,4.30,65.53
+2026-04-20,12:47,9170,M. Easley,PU-01,FuelMart 112,Ketterman,Unleaded,16.48,3.85,63.45
+2026-04-20,15:08,4417,T. Okafor,VAN-01,QuickFuel #214,Harlan,Unleaded,22.98,3.90,89.62
+2026-04-20,16:01,8126,S. Lindqvist,VAN-03,CornerPump,Harlan,Unleaded,16.04,3.80,60.95
+2026-04-20,17:06,3358,A. Maretti,VAN-04,CornerPump,Harlan,Unleaded,16.30,3.83,62.43
+2026-04-22,09:58,6031,R. Calloway,TRK-01,MilePost Fuel,Ravel Junction,Diesel,31.37,4.40,138.03
+2026-04-23,07:57,8126,S. Lindqvist,VAN-03,FuelMart 112,Ketterman,Unleaded,12.42,3.98,49.43
+2026-04-23,10:37,3358,A. Maretti,VAN-04,Highway 9 Fuel,Ketterman,Unleaded,17.95,4.02,72.16
+2026-04-23,18:22,7284,C. Prentiss,VAN-05,MilePost Fuel,Ravel Junction,Unleaded,19.19,3.89,74.65
+2026-04-27,06:24,9170,M. Easley,PU-01,MilePost Fuel,Ravel Junction,Unleaded,17.72,3.83,67.87
+2026-04-27,09:38,2945,D. Whitfield,TRK-02,Highway 9 Fuel,Ketterman,Diesel,17.78,4.44,78.94
+2026-04-27,09:57,5903,J. Brauer,VAN-02,MilePost Fuel,Ravel Junction,Unleaded,22.10,3.78,83.54
+2026-04-27,16:02,3358,A. Maretti,VAN-04,QuickFuel #214,Harlan,Unleaded,16.82,3.81,64.08
+2026-04-28,11:42,4417,T. Okafor,VAN-01,MilePost Fuel,Ravel Junction,Unleaded,11.88,3.80,45.14
+2026-04-29,07:42,6031,R. Calloway,TRK-01,Petro Plaza,Harlan,Diesel,28.77,4.44,127.74
+2026-04-30,12:28,7284,C. Prentiss,VAN-05,Gas-N-Go 7,Delmore,Unleaded,17.93,3.95,70.82
+2026-05-04,08:21,3358,A. Maretti,VAN-04,QuickFuel #214,Harlan,Unleaded,24.03,3.80,91.31
+2026-05-04,08:31,2945,D. Whitfield,TRK-02,QuickFuel #214,Harlan,Diesel,26.86,4.49,120.60
+2026-05-04,13:28,8126,S. Lindqvist,VAN-03,FuelMart 112,Ketterman,Unleaded,20.42,3.90,79.64
+2026-05-04,13:33,5903,J. Brauer,VAN-02,MilePost Fuel,Ravel Junction,Unleaded,16.47,3.87,63.74
+2026-05-04,16:57,4417,T. Okafor,VAN-01,TruStop 41,Delmore,Unleaded,17.74,3.93,69.72
+2026-05-05,08:47,9170,M. Easley,PU-01,TruStop 41,Delmore,Unleaded,13.25,3.87,51.28
+2026-05-06,09:32,6031,R. Calloway,TRK-01,Petro Plaza,Harlan,Diesel,21.30,4.47,95.21
+2026-05-06,18:04,7284,C. Prentiss,VAN-05,FuelMart 112,Ketterman,Unleaded,17.33,3.92,67.93
+2026-05-07,08:06,3358,A. Maretti,VAN-04,FuelMart 112,Ketterman,Unleaded,16.89,3.99,67.39
+2026-05-07,12:33,8126,S. Lindqvist,VAN-03,QuickFuel #214,Harlan,Unleaded,19.80,3.99,79.00
+2026-05-11,06:06,9170,M. Easley,PU-01,Gas-N-Go 7,Delmore,Unleaded,12.36,3.84,47.46
+2026-05-11,06:23,5903,J. Brauer,VAN-02,QuickFuel #214,Harlan,Unleaded,15.79,3.83,60.48
+2026-05-11,06:25,4417,T. Okafor,VAN-01,QuickFuel #214,Harlan,Unleaded,15.74,3.76,59.18
+2026-05-11,10:10,6031,R. Calloway,TRK-01,FuelMart 112,Ketterman,Diesel,21.68,4.60,99.73
+2026-05-13,09:12,1502,floater,VAN-03,MilePost Fuel,Ravel Junction,Unleaded,18.40,3.71,68.26
+2026-05-13,09:39,3358,A. Maretti,VAN-04,FuelMart 112,Ketterman,Unleaded,20.04,3.86,77.35
+2026-05-13,11:05,1502,floater,TRK-01,FuelMart 112,Ketterman,Diesel,11.80,4.55,53.69
+2026-05-13,13:50,7284,C. Prentiss,VAN-05,MilePost Fuel,Ravel Junction,Unleaded,15.60,3.82,59.59
+2026-05-13,14:33,8126,S. Lindqvist,VAN-03,FuelMart 112,Ketterman,Unleaded,17.42,3.86,67.24
+2026-05-13,16:56,2945,D. Whitfield,TRK-02,QuickFuel #214,Harlan,Diesel,21.86,4.57,99.90
+2026-05-14,06:30,4417,T. Okafor,VAN-01,Highway 9 Fuel,Ketterman,Unleaded,21.71,3.74,81.20
+2026-05-15,16:31,7284,C. Prentiss,VAN-05,Petro Plaza,Harlan,Unleaded,19.03,3.92,74.60
+2026-05-15,17:41,7284,C. Prentiss,VAN-05,Petro Plaza,Harlan,Unleaded,12.33,3.91,48.21
+2026-05-18,06:52,5903,J. Brauer,VAN-02,CornerPump,Harlan,Unleaded,11.32,3.74,42.34
+2026-05-18,10:23,9170,M. Easley,PU-01,Highway 9 Fuel,Ketterman,Unleaded,19.70,3.82,75.25
+2026-05-18,10:54,2945,D. Whitfield,TRK-02,CornerPump,Harlan,Diesel,19.12,4.64,88.72
+2026-05-18,11:49,3358,A. Maretti,VAN-04,FuelMart 112,Ketterman,Unleaded,15.62,3.63,56.70
+2026-05-18,19:29,7284,C. Prentiss,VAN-05,Petro Plaza,Harlan,Unleaded,20.23,3.67,74.24
+2026-05-19,10:59,6031,R. Calloway,TRK-01,Gas-N-Go 7,Delmore,Diesel,32.06,4.62,148.12
+2026-05-20,10:17,4417,T. Okafor,VAN-01,FuelMart 112,Ketterman,Unleaded,11.94,3.83,45.73
+2026-05-22,10:14,8126,S. Lindqvist,VAN-03,FuelMart 112,Ketterman,Unleaded,16.63,3.75,62.36
+2026-05-22,12:39,5903,J. Brauer,VAN-02,TruStop 41,Delmore,Unleaded,12.04,3.64,43.83
+2026-05-24,10:27,2945,D. Whitfield,TRK-02,QuickFuel #214,Harlan,Diesel,14.89,4.71,70.13
+2026-05-25,10:21,9170,M. Easley,PU-01,Highway 9 Fuel,Ketterman,Unleaded,15.06,3.67,55.27
+2026-05-25,15:12,2945,D. Whitfield,TRK-02,Highway 9 Fuel,Ketterman,Diesel,24.39,4.68,114.15
+2026-05-26,14:21,6031,R. Calloway,TRK-01,Gas-N-Go 7,Delmore,Diesel,19.76,4.67,92.28
+2026-05-27,07:02,7284,C. Prentiss,VAN-05,Highway 9 Fuel,Ketterman,Unleaded,15.57,3.60,56.05
+2026-05-27,13:36,3358,A. Maretti,VAN-04,QuickFuel #214,Harlan,Unleaded,21.30,3.68,78.38
+2026-05-27,18:27,4417,T. Okafor,VAN-01,Gas-N-Go 7,Delmore,Unleaded,15.76,3.60,56.74
+2026-05-27,19:43,8126,S. Lindqvist,VAN-03,QuickFuel #214,Harlan,Unleaded,18.38,3.80,69.84
+2026-06-01,06:23,9170,M. Easley,PU-01,TruStop 41,Delmore,Unleaded,21.82,3.58,78.12
+2026-06-01,06:56,5903,J. Brauer,VAN-02,MilePost Fuel,Ravel Junction,Unleaded,13.56,3.59,48.68
+2026-06-01,10:59,8126,S. Lindqvist,VAN-03,CornerPump,Harlan,Unleaded,14.19,3.55,50.37
+2026-06-01,13:15,4417,T. Okafor,VAN-01,MilePost Fuel,Ravel Junction,Unleaded,13.40,3.57,47.84
+2026-06-01,16:41,2945,D. Whitfield,TRK-02,MilePost Fuel,Ravel Junction,Diesel,22.44,4.86,109.06
+2026-06-02,10:22,6031,R. Calloway,TRK-01,TruStop 41,Delmore,Diesel,25.97,4.83,125.44
+2026-06-03,14:13,7284,C. Prentiss,VAN-05,FuelMart 112,Ketterman,Unleaded,15.96,3.70,59.05
+2026-06-04,09:48,2945,D. Whitfield,TRK-02,Gas-N-Go 7,Delmore,Diesel,22.84,4.75,108.49
+2026-06-04,16:27,4417,T. Okafor,VAN-01,CornerPump,Harlan,Unleaded,21.42,3.62,77.54
+2026-06-05,16:03,3358,A. Maretti,VAN-04,MilePost Fuel,Ravel Junction,Unleaded,24.46,3.65,89.28
+2026-06-05,19:11,8126,S. Lindqvist,VAN-03,Highway 9 Fuel,Ketterman,Unleaded,14.61,3.72,54.35
+2026-06-08,08:55,4417,T. Okafor,VAN-01,CornerPump,Harlan,Unleaded,22.55,3.58,80.73
+2026-06-08,11:47,5903,J. Brauer,VAN-02,QuickFuel #214,Harlan,Unleaded,12.98,3.45,44.78
+2026-06-08,15:00,9170,M. Easley,PU-01,Highway 9 Fuel,Ketterman,Unleaded,13.84,3.54,48.99
+2026-06-08,19:12,7284,C. Prentiss,VAN-05,Gas-N-Go 7,Delmore,Unleaded,20.50,3.53,72.36
+2026-06-09,06:06,3358,A. Maretti,VAN-04,CornerPump,Harlan,Unleaded,27.14,3.54,96.08
+2026-06-09,07:48,2945,D. Whitfield,TRK-02,Petro Plaza,Harlan,Diesel,36.40,4.88,177.63
+2026-06-09,12:09,8126,S. Lindqvist,VAN-03,Highway 9 Fuel,Ketterman,Unleaded,12.75,3.67,46.79
+2026-06-11,06:13,6031,R. Calloway,TRK-01,CornerPump,Harlan,Diesel,26.10,4.92,128.41
+2026-06-11,16:30,7284,C. Prentiss,VAN-05,Petro Plaza,Harlan,Unleaded,23.18,3.48,80.67
+2026-06-12,17:19,2945,D. Whitfield,TRK-02,Petro Plaza,Harlan,Diesel,17.55,4.77,83.71
+2026-06-15,13:31,4417,T. Okafor,VAN-01,Highway 9 Fuel,Ketterman,Unleaded,20.18,3.53,71.24
+2026-06-15,16:52,5903,J. Brauer,VAN-02,Petro Plaza,Harlan,Unleaded,21.03,3.51,73.82
+2026-06-15,18:47,8126,S. Lindqvist,VAN-03,Highway 9 Fuel,Ketterman,Unleaded,18.49,3.58,66.19
+2026-06-16,17:29,9170,M. Easley,PU-01,QuickFuel #214,Harlan,Unleaded,17.93,3.46,62.04
+2026-06-17,11:21,9170,M. Easley,PU-01,CornerPump,Harlan,Unleaded,13.70,4.94,67.68
+2026-06-17,13:14,3358,A. Maretti,VAN-04,TruStop 41,Delmore,Unleaded,17.09,3.60,61.52
+2026-06-18,06:36,6031,R. Calloway,TRK-01,Gas-N-Go 7,Delmore,Diesel,27.80,4.97,138.17
+2026-06-19,10:45,5903,J. Brauer,VAN-02,Petro Plaza,Harlan,Unleaded,15.02,3.60,54.07
+2026-06-22,08:20,9170,M. Easley,PU-01,Petro Plaza,Harlan,Unleaded,14.06,3.53,49.63
+2026-06-22,12:41,7284,C. Prentiss,VAN-05,QuickFuel #214,Harlan,Unleaded,15.41,3.57,55.01
+2026-06-22,13:04,4417,T. Okafor,VAN-01,Petro Plaza,Harlan,Unleaded,19.83,3.66,72.58
+2026-09-11,08:05,8126,S. Lindqvist,VAN-03,FuelMart 112,Ketterman,Unleaded,twelve,3.66,43.92
+2026-06-22,13:19,8126,S. Lindqvist,VAN-03,Highway 9 Fuel,Ketterman,Unleaded,18.63,3.69,68.74
+2026-06-22,19:59,2945,D. Whitfield,TRK-02,QuickFuel #214,Harlan,Diesel,15.71,4.80,75.41
+2026-06-23,07:16,5903,J. Brauer,VAN-02,Highway 9 Fuel,Ketterman,Unleaded,18.02,3.50,63.07
+2026-06-23,12:29,3358,A. Maretti,VAN-04,TruStop 41,Delmore,Unleaded,18.55,3.57,66.22
+2026-06-23,13:01,6031,R. Calloway,TRK-01,Gas-N-Go 7,Delmore,Diesel,34.06,4.85,165.19
+2026-06-24,06:01,7284,C. Prentiss,VAN-05,MilePost Fuel,Ravel Junction,Unleaded,11.33,3.64,41.24
+2026-06-25,16:32,4417,T. Okafor,VAN-01,Highway 9 Fuel,Ketterman,Unleaded,12.81,3.59,45.99
+2026-06-26,14:40,9170,M. Easley,PU-01,CornerPump,Harlan,Unleaded,12.89,3.50,45.12
+2026-06-26,15:03,7284,C. Prentiss,VAN-05,Petro Plaza,Harlan,Unleaded,18.89,3.60,68.00
+2026-06-26,15:46,7284,C. Prentiss,VAN-05,TruStop 41,Delmore,Unleaded,12.51,3.69,46.16
+2026-06-29,06:14,5903,J. Brauer,VAN-02,Highway 9 Fuel,Ketterman,Unleaded,16.98,3.60,61.13
+2026-06-29,08:20,8126,S. Lindqvist,VAN-03,CornerPump,Harlan,Unleaded,18.26,3.74,68.29
+2026-06-29,09:26,2945,D. Whitfield,TRK-02,Gas-N-Go 7,Delmore,Diesel,17.96,4.85,87.11
+2026-06-29,14:00,3358,A. Maretti,VAN-04,Highway 9 Fuel,Ketterman,Unleaded,16.99,3.60,61.16
+2026-06-30,15:28,6031,R. Calloway,TRK-01,QuickFuel #214,Harlan,Diesel,26.77,4.93,131.98
+2026-06-30,17:51,9170,M. Easley,PU-01,Highway 9 Fuel,Ketterman,Unleaded,19.76,3.73,73.70
+2026-07-01,19:03,4417,T. Okafor,VAN-01,QuickFuel #214,Harlan,Unleaded,11.72,3.58,41.96
+2026-07-02,12:04,7284,C. Prentiss,VAN-05,Petro Plaza,Harlan,Unleaded,13.76,3.56,48.99
+2026-07-06,09:06,8126,S. Lindqvist,VAN-03,CornerPump,Harlan,Unleaded,12.79,3.68,47.07
+2026-07-06,10:28,9170,M. Easley,PU-01,TruStop 41,Delmore,Unleaded,17.89,3.71,66.37
+2026-07-06,11:20,7284,C. Prentiss,VAN-05,Petro Plaza,Harlan,Unleaded,18.78,3.62,67.98
+2026-07-06,12:46,6031,R. Calloway,TRK-01,Gas-N-Go 7,Delmore,Diesel,35.55,4.87,173.13
+2026-07-06,14:24,2945,D. Whitfield,TRK-02,TruStop 41,Delmore,Diesel,14.47,5.02,72.64
+2026-07-06,17:21,3358,A. Maretti,VAN-04,QuickFuel #214,Harlan,Unleaded,23.65,3.75,88.69
+2026-07-06,18:41,5903,J. Brauer,VAN-02,MilePost Fuel,Ravel Junction,Unleaded,15.17,3.62,54.92
+2026-07-10,09:06,3358,A. Maretti,VAN-04,CornerPump,Harlan,Unleaded,21.20,3.70,78.44
+2026-07-10,16:14,8126,S. Lindqvist,VAN-03,CornerPump,Harlan,Unleaded,15.84,3.69,58.45
+2026-07-10,18:01,4417,T. Okafor,VAN-01,Gas-N-Go 7,Delmore,Unleaded,13.68,3.68,50.34
+2026-07-10,19:13,5903,J. Brauer,VAN-02,QuickFuel #214,Harlan,Premium,13.95,4.30,59.98
+2026-07-13,07:03,5903,J. Brauer,VAN-02,FuelMart 112,Ketterman,Unleaded,17.64,3.59,63.33
+2026-07-13,08:24,9170,M. Easley,PU-01,Petro Plaza,Harlan,Unleaded,14.53,3.70,53.76
+2026-07-13,11:52,2945,D. Whitfield,TRK-02,TruStop 41,Delmore,Diesel,16.25,4.93,80.11
+2026-07-14,09:08,7284,C. Prentiss,VAN-05,MilePost Fuel,Ravel Junction,Unleaded,16.26,3.67,59.67
+2026-07-14,19:36,6031,R. Calloway,TRK-01,Highway 9 Fuel,Ketterman,Diesel,22.91,5.12,117.30
+2026-07-15,11:41,8126,S. Lindqvist,VAN-03,TruStop 41,Delmore,Unleaded,20.77,3.51,72.90
+2026-07-17,11:10,3358,A. Maretti,VAN-04,Petro Plaza,Harlan,Unleaded,25.21,3.49,87.98
+2026-07-20,07:19,2945,D. Whitfield,TRK-02,MilePost Fuel,Ravel Junction,Diesel,21.31,5.09,108.47
+2026-07-20,16:07,5903,J. Brauer,VAN-02,FuelMart 112,Ketterman,Unleaded,18.71,3.62,67.73
+2026-07-20,16:58,9170,M. Easley,PU-01,QuickFuel #214,Harlan,Unleaded,19.26,3.70,71.26
+2026-07-20,17:01,4417,T. Okafor,VAN-01,CornerPump,Harlan,Unleaded,17.37,3.55,61.66
+2026-07-20,18:25,6031,R. Calloway,TRK-01,Petro Plaza,Harlan,Diesel,18.82,4.94,92.97
+2026-07-21,07:03,9170,M. Easley,PU-01,TruStop 41,Delmore,Unleaded,14.60,3.73,54.46
+2026-07-21,12:06,3358,A. Maretti,VAN-04,Highway 9 Fuel,Ketterman,Unleaded,26.80,3.57,95.68
+2026-07-21,18:12,9170,M. Easley,PU-01,TruStop 41,Delmore,Unleaded,11.90,3.70,44.03
+2026-07-23,11:20,6031,R. Calloway,TRK-01,Highway 9 Fuel,Ketterman,Diesel,32.41,4.96,160.75
+2026-07-23,17:05,4417,T. Okafor,VAN-01,TruStop 41,Delmore,Unleaded,20.69,3.71,76.76
+2026-07-23,17:11,7284,C. Prentiss,VAN-05,TruStop 41,Delmore,Unleaded,12.01,3.73,44.80
+2026-07-24,14:24,8126,S. Lindqvist,VAN-03,FuelMart 112,Ketterman,Unleaded,14.53,3.70,53.76
+2026-07-24,16:54,5903,J. Brauer,VAN-02,CornerPump,Harlan,Unleaded,12.32,3.73,45.95
+2026-07-27,10:13,3358,A. Maretti,VAN-04,TruStop 41,Delmore,Unleaded,14.91,3.65,54.42
+2026-07-27,12:37,7284,C. Prentiss,VAN-05,CornerPump,Harlan,Unleaded,15.88,3.81,60.50
+2026-07-27,15:23,9170,M. Easley,PU-01,QuickFuel #214,Harlan,Unleaded,19.54,3.82,74.64
+2026-07-28,17:09,2945,D. Whitfield,TRK-02,Gas-N-Go 7,Delmore,Diesel,16.95,5.19,87.97
+2026-07-29,07:20,8126,S. Lindqvist,VAN-03,TruStop 41,Delmore,Unleaded,16.31,3.67,59.86
+2026-07-30,13:37,4417,T. Okafor,VAN-01,FuelMart 112,Ketterman,Unleaded,15.42,3.66,56.44
+2026-07-31,15:20,7284,C. Prentiss,VAN-05,Gas-N-Go 7,Delmore,Unleaded,15.70,3.81,59.82
+2026-07-31,16:10,5903,J. Brauer,VAN-02,CornerPump,Harlan,Unleaded,14.16,3.72,52.68
+2026-07-31,17:55,3358,A. Maretti,VAN-04,Petro Plaza,Harlan,Unleaded,18.39,3.61,66.39
+2026-07-31,19:02,6031,R. Calloway,TRK-01,Petro Plaza,Harlan,Diesel,29.54,5.15,152.13
+2026-08-02,10:29,3358,A. Maretti,VAN-04,Petro Plaza,Harlan,Unleaded,16.39,3.82,62.61
+2026-08-03,07:24,4417,T. Okafor,VAN-01,Petro Plaza,Harlan,Unleaded,17.12,3.84,65.74
+2026-08-03,13:49,8126,S. Lindqvist,VAN-03,CornerPump,Harlan,Unleaded,15.11,3.77,56.96
+2026-08-03,15:03,2945,D. Whitfield,TRK-02,MilePost Fuel,Ravel Junction,Diesel,17.69,5.04,89.16
+2026-08-04,19:33,3358,A. Maretti,VAN-04,Gas-N-Go 7,Delmore,Unleaded,28.01,3.87,108.40
+2026-08-05,16:03,9170,M. Easley,PU-01,MilePost Fuel,Ravel Junction,Unleaded,12.70,3.74,47.50
+2026-08-06,07:34,7284,C. Prentiss,VAN-05,TruStop 41,Delmore,Unleaded,11.54,3.90,45.01
+2026-08-06,09:21,5903,J. Brauer,VAN-02,FuelMart 112,Ketterman,Unleaded,22.69,3.78,85.77
+2026-08-07,12:52,6031,R. Calloway,TRK-01,Highway 9 Fuel,Ketterman,Diesel,32.02,5.04,161.38
+2026-08-07,15:27,7284,C. Prentiss,VAN-05,QuickFuel #214,Harlan,Unleaded,16.66,3.79,63.14
+2026-08-07,16:11,7284,C. Prentiss,VAN-05,CornerPump,Harlan,Unleaded,12.50,3.73,46.62
+2026-08-10,12:31,2945,D. Whitfield,TRK-02,Petro Plaza,Harlan,Diesel,18.04,5.23,94.35
+2026-08-10,17:23,3358,A. Maretti,VAN-04,Highway 9 Fuel,Ketterman,Unleaded,14.34,3.85,55.21
+2026-08-10,18:25,4417,T. Okafor,VAN-01,TruStop 41,Delmore,Unleaded,13.79,3.65,50.33
+2026-08-11,08:10,8126,S. Lindqvist,VAN-03,QuickFuel #214,Harlan,Unleaded,17.24,3.86,66.55
+2026-08-11,13:30,7284,C. Prentiss,VAN-05,QuickFuel #214,Harlan,Unleaded,21.11,3.72,78.53
+2026-08-14,12:24,8126,S. Lindqvist,VAN-03,CornerPump,Harlan,Unleaded,31.80,3.82,121.48
+2026-08-14,13:25,5903,J. Brauer,VAN-02,FuelMart 112,Ketterman,Unleaded,15.53,3.70,57.46
+2026-08-14,13:48,9170,M. Easley,PU-01,MilePost Fuel,Ravel Junction,Unleaded,11.01,3.66,40.30
+2026-08-14,13:59,3358,A. Maretti,VAN-04,CornerPump,Harlan,Unleaded,26.48,3.71,98.24
+2026-08-14,18:11,6031,R. Calloway,TRK-01,Petro Plaza,Harlan,Diesel,25.14,5.13,128.97
+2026-08-17,11:43,7284,C. Prentiss,VAN-05,QuickFuel #214,Harlan,Unleaded,15.53,3.73,57.93
+2026-08-17,19:17,4417,T. Okafor,VAN-01,MilePost Fuel,Ravel Junction,Unleaded,20.66,3.83,79.13
+2026-08-18,11:08,2945,D. Whitfield,TRK-02,Highway 9 Fuel,Ketterman,Diesel,26.10,5.39,140.68
+2026-08-18,14:40,9170,M. Easley,PU-01,QuickFuel #214,Harlan,Unleaded,12.80,3.76,48.13
+2026-08-19,10:24,8126,S. Lindqvist,VAN-03,TruStop 41,Delmore,Unleaded,19.72,3.71,73.16
+2026-08-21,15:29,5903,J. Brauer,VAN-02,Gas-N-Go 7,Delmore,Premium,14.14,4.47,63.21
+2026-08-21,19:40,6031,R. Calloway,TRK-01,MilePost Fuel,Ravel Junction,Diesel,33.83,5.29,178.96
+2026-08-24,09:19,2945,D. Whitfield,TRK-02,Petro Plaza,Harlan,Diesel,19.89,5.41,107.60
+2026-08-24,14:46,4417,T. Okafor,VAN-01,CornerPump,Harlan,Unleaded,21.23,3.73,79.19
+2026-08-24,18:18,5903,J. Brauer,VAN-02,Petro Plaza,Harlan,Unleaded,18.72,3.94,73.76
+2026-08-24,18:28,9170,M. Easley,PU-01,QuickFuel #214,Harlan,Unleaded,19.93,3.83,76.33
+2026-08-24,19:34,8126,S. Lindqvist,VAN-03,Gas-N-Go 7,Delmore,Unleaded,11.99,3.84,46.04
+2026-08-24,19:53,3358,A. Maretti,VAN-04,MilePost Fuel,Ravel Junction,Unleaded,28.46,3.76,107.01
+2026-08-25,07:31,7284,C. Prentiss,VAN-05,MilePost Fuel,Ravel Junction,Unleaded,22.59,3.84,86.75
+2026-08-27,16:45,2945,D. Whitfield,TRK-02,MilePost Fuel,Ravel Junction,Diesel,26.99,5.27,142.24
+2026-08-31,08:26,6031,R. Calloway,TRK-01,Petro Plaza,Harlan,Diesel,19.03,5.41,102.95
+2026-08-31,13:42,5903,J. Brauer,VAN-02,Highway 9 Fuel,Ketterman,Unleaded,16.23,3.81,61.84
+2026-08-31,19:22,4417,T. Okafor,VAN-01,TruStop 41,Delmore,Unleaded,20.59,3.82,78.65
+2026-01-15,12:40,9170,M. Easley,PU-01,CornerPump,Harlan
+2026-08-31,19:46,3358,A. Maretti,VAN-04,CornerPump,Harlan,Unleaded,27.57,3.84,105.87
+2026-09-01,12:38,2945,D. Whitfield,TRK-02,Petro Plaza,Harlan,Diesel,15.46,5.45,84.26
+2026-09-01,18:47,9170,M. Easley,PU-01,TruStop 41,Delmore,Unleaded,11.85,3.83,45.39
+2026-09-02,14:07,8126,S. Lindqvist,VAN-03,Petro Plaza,Harlan,Unleaded,18.89,3.70,69.89
+2026-09-03,07:13,7284,C. Prentiss,VAN-05,TruStop 41,Delmore,Unleaded,17.57,3.78,66.41
+2026-09-04,07:46,4417,T. Okafor,VAN-01,CornerPump,Harlan,Unleaded,14.40,3.74,53.86
+2026-09-04,08:58,4417,T. Okafor,VAN-01,Petro Plaza,Harlan,Midgrade,12.71,4.11,52.24
+2026-09-04,13:12,3358,A. Maretti,VAN-04,QuickFuel #214,Harlan,Unleaded,19.44,3.76,73.09
+2026-09-07,13:46,9170,M. Easley,PU-01,QuickFuel #214,Harlan,Unleaded,11.84,3.84,45.47
+2026-09-07,14:57,6031,R. Calloway,TRK-01,MilePost Fuel,Ravel Junction,Diesel,33.91,5.47,185.49
+2026-09-07,15:09,5903,J. Brauer,VAN-02,QuickFuel #214,Harlan,Unleaded,16.97,3.80,64.49
+2026-09-08,13:20,8126,S. Lindqvist,VAN-03,Gas-N-Go 7,Delmore,Unleaded,13.10,3.76,49.26
+2026-09-10,08:45,2945,D. Whitfield,TRK-02,TruStop 41,Delmore,Diesel,21.22,5.58,118.41
+2026-09-10,18:25,3358,A. Maretti,VAN-04,TruStop 41,Delmore,Unleaded,17.78,3.77,67.03
+2026-09-11,06:18,5903,J. Brauer,VAN-02,TruStop 41,Delmore,Unleaded,19.89,3.78,75.18
+2026-09-14,08:51,7284,C. Prentiss,VAN-05,Highway 9 Fuel,Ketterman,Unleaded,12.58,3.73,46.92
+2026-09-14,10:37,9170,M. Easley,PU-01,Highway 9 Fuel,Ketterman,Unleaded,17.64,3.68,64.92
+2026-09-14,13:21,4417,T. Okafor,VAN-01,Gas-N-Go 7,Delmore,Unleaded,22.54,3.77,84.98
+2026-09-15,06:15,6031,R. Calloway,TRK-01,Gas-N-Go 7,Delmore,Diesel,24.70,5.62,138.81
+2026-09-17,11:22,8126,S. Lindqvist,VAN-03,MilePost Fuel,Ravel Junction,Unleaded,15.55,3.86,60.02
+2026-09-17,13:09,7284,C. Prentiss,VAN-05,MilePost Fuel,Ravel Junction,Unleaded,11.83,3.69,43.65
+2026-09-18,15:31,7284,C. Prentiss,VAN-05,FuelMart 112,Ketterman,Unleaded,16.85,3.79,63.86
+2026-09-18,16:20,7284,C. Prentiss,VAN-05,FuelMart 112,Ketterman,Unleaded,12.40,3.79,47.00
+2026-09-21,07:43,4417,T. Okafor,VAN-01,QuickFuel #214,Harlan,Unleaded,17.00,3.83,65.11
+2026-09-21,13:34,5903,J. Brauer,VAN-02,Highway 9 Fuel,Ketterman,Unleaded,13.96,3.72,51.93
+2026-09-21,17:29,3358,A. Maretti,VAN-04,CornerPump,Harlan,Unleaded,16.34,3.93,64.22
+2026-09-21,17:52,2945,D. Whitfield,TRK-02,CornerPump,Harlan,Diesel,24.36,5.79,141.04
+2026-09-22,15:37,8126,S. Lindqvist,VAN-03,TruStop 41,Delmore,Unleaded,24.90,3.69,91.88
+2026-09-23,13:48,9170,M. Easley,PU-01,MilePost Fuel,Ravel Junction,Unleaded,21.93,3.73,81.80
+2026-09-24,19:47,6031,R. Calloway,TRK-01,FuelMart 112,Ketterman,Diesel,27.77,5.72,158.84
+2026-09-28,06:22,3358,A. Maretti,VAN-04,Petro Plaza,Harlan,Unleaded,18.69,3.78,70.65
+2026-09-28,09:42,2945,D. Whitfield,TRK-02,Petro Plaza,Harlan,Diesel,20.70,5.95,123.17
+2026-09-28,09:48,5903,J. Brauer,VAN-02,CornerPump,Harlan,Unleaded,16.98,3.72,63.17
+2026-09-28,10:29,7284,C. Prentiss,VAN-05,QuickFuel #214,Harlan,Unleaded,22.09,3.82,84.38
+2026-09-28,11:09,8126,S. Lindqvist,VAN-03,Gas-N-Go 7,Delmore,Unleaded,16.31,3.79,61.81
+2026-09-28,16:32,4417,T. Okafor,VAN-01,QuickFuel #214,Harlan,Unleaded,11.38,3.80,43.24
+2026-09-29,07:22,6031,R. Calloway,TRK-01,Gas-N-Go 7,Delmore,Diesel,20.27,5.81,117.77
+2026-09-30,09:44,9170,M. Easley,PU-01,CornerPump,Harlan,Unleaded,16.65,3.73,62.10
+2026-09-30,12:56,8126,S. Lindqvist,VAN-03,FuelMart 112,Ketterman,Unleaded,17.47,3.89,67.96
+2026-10-01,12:51,4417,T. Okafor,VAN-01,TruStop 41,Delmore,Unleaded,12.96,3.70,47.95
+2026-10-02,13:55,3358,A. Maretti,VAN-04,Highway 9 Fuel,Ketterman,Unleaded,33.40,3.82,127.59
+2026-10-05,12:18,7284,C. Prentiss,VAN-05,CornerPump,Harlan,Unleaded,23.05,3.91,90.13
+2026-10-05,14:52,3358,A. Maretti,VAN-04,Highway 9 Fuel,Ketterman,Unleaded,14.79,3.78,55.91
+2026-10-05,14:52,2945,D. Whitfield,TRK-02,MilePost Fuel,Ravel Junction,Diesel,17.92,6.00,107.52
+2026-10-05,16:08,5903,J. Brauer,VAN-02,Petro Plaza,Harlan,Unleaded,22.41,3.85,86.28
+2026-10-06,09:22,8126,S. Lindqvist,VAN-03,MilePost Fuel,Ravel Junction,Unleaded,19.13,4.01,76.71
+2026-10-06,11:37,4417,T. Okafor,VAN-01,Petro Plaza,Harlan,Unleaded,21.94,3.86,84.69
+2026-10-06,17:40,9170,M. Easley,PU-01,Highway 9 Fuel,Ketterman,Unleaded,17.68,3.85,68.07
+2026-10-07,16:44,5903,J. Brauer,VAN-02,Petro Plaza,Harlan,Unleaded,10.40,6.32,65.73
+2026-10-08,06:11,6031,R. Calloway,TRK-01,Petro Plaza,Harlan,Diesel,32.85,6.04,198.41
+2026-10-12,10:36,5903,J. Brauer,VAN-02,Highway 9 Fuel,Ketterman,Unleaded,17.27,3.77,65.11
+2026-10-12,12:40,7284,C. Prentiss,VAN-05,CornerPump,Harlan,Unleaded,15.11,3.87,58.48
+2026-10-12,16:01,2945,D. Whitfield,TRK-02,MilePost Fuel,Ravel Junction,Diesel,15.69,6.07,95.24
+2026-10-12,16:55,4417,T. Okafor,VAN-01,QuickFuel #214,Harlan,Unleaded,20.57,3.87,79.61
+2026-10-12,17:13,9170,M. Easley,PU-01,MilePost Fuel,Ravel Junction,Unleaded,14.28,3.84,54.84
+2026-10-12,18:13,3358,A. Maretti,VAN-04,QuickFuel #214,Harlan,Unleaded,24.68,3.84,94.77
+2026-10-14,16:13,8126,S. Lindqvist,VAN-03,FuelMart 112,Ketterman,Unleaded,19.08,3.78,72.12
+2026-10-15,11:23,6031,R. Calloway,TRK-01,Highway 9 Fuel,Ketterman,Diesel,30.81,5.98,184.24
+2026-10-15,19:08,2945,D. Whitfield,TRK-02,Highway 9 Fuel,Ketterman,Diesel,15.95,6.12,97.61
+2026-10-16,13:29,5903,J. Brauer,VAN-02,Gas-N-Go 7,Delmore,Premium,12.87,4.61,59.33
+2026-10-16,19:10,5903,J. Brauer,VAN-02,CornerPump,Harlan,Unleaded,16.12,3.88,62.55
+2026-10-19,07:55,7284,C. Prentiss,VAN-05,CornerPump,Harlan,Unleaded,18.24,3.83,69.86
+2026-10-19,07:58,4417,T. Okafor,VAN-01,MilePost Fuel,Ravel Junction,Unleaded,16.40,3.89,63.80
+2026-10-19,10:10,9170,M. Easley,PU-01,Petro Plaza,Harlan,Unleaded,13.04,3.73,48.64
+2026-10-19,10:41,2945,D. Whitfield,TRK-02,TruStop 41,Delmore,Diesel,27.20,6.03,164.02
+2026-10-19,11:07,3358,A. Maretti,VAN-04,CornerPump,Harlan,Unleaded,27.40,3.90,106.86
+2026-10-19,18:51,8126,S. Lindqvist,VAN-03,QuickFuel #214,Harlan,Unleaded,11.88,3.92,46.57
+2026-10-21,14:06,5903,J. Brauer,VAN-02,Gas-N-Go 7,Delmore,Unleaded,18.03,3.72,67.07
+2026-10-23,10:11,6031,R. Calloway,TRK-01,Petro Plaza,Harlan,Diesel,35.63,5.99,213.42
+2026-10-23,12:35,7284,C. Prentiss,VAN-05,Highway 9 Fuel,Ketterman,Unleaded,16.83,3.73,62.78
+2026-10-23,16:24,7284,C. Prentiss,VAN-05,Petro Plaza,Harlan,Unleaded,18.51,3.72,68.86
+2026-10-23,17:03,7284,C. Prentiss,VAN-05,TruStop 41,Delmore,Unleaded,12.43,3.77,46.86
+2026-10-25,09:05,4417,T. Okafor,VAN-01,Highway 9 Fuel,Ketterman,Unleaded,19.27,3.79,73.03
+2026-10-26,06:33,2945,D. Whitfield,TRK-02,TruStop 41,Delmore,Diesel,17.66,6.16,108.79
+2026-10-26,07:14,5903,J. Brauer,VAN-02,TruStop 41,Delmore,Unleaded,12.83,4.00,51.32
+2026-10-26,09:37,3358,A. Maretti,VAN-04,QuickFuel #214,Harlan,Unleaded,25.03,3.99,99.87
+2026-10-26,13:11,9170,M. Easley,PU-01,CornerPump,Harlan,Unleaded,13.98,3.93,54.94
+2026-10-26,13:38,8126,S. Lindqvist,VAN-03,FuelMart 112,Ketterman,Unleaded,12.82,3.86,49.49
+2026-10-27,06:43,4417,T. Okafor,VAN-01,Highway 9 Fuel,Ketterman,Unleaded,21.60,3.81,82.30
+2026-10-28,13:34,3358,A. Maretti,VAN-04,TruStop 41,Delmore,Unleaded,19.88,4.00,79.52
+2026-10-29,07:14,5903,J. Brauer,VAN-02,Highway 9 Fuel,Ketterman,Unleaded,21.61,4.01,86.66
+2026-10-29,12:05,7284,C. Prentiss,VAN-05,QuickFuel #214,Harlan,Unleaded,13.42,3.88,52.07
+2026-11-02,12:55,6031,R. Calloway,TRK-01,CornerPump,Harlan,Diesel,29.02,6.05,175.57
+2026-11-02,13:35,2945,D. Whitfield,TRK-02,CornerPump,Harlan,Diesel,13.59,6.15,83.58
+2026-11-02,17:01,4417,T. Okafor,VAN-01,Highway 9 Fuel,Ketterman,Unleaded,13.94,3.88,54.09
+2026-11-03,10:28,9170,M. Easley,PU-01,Petro Plaza,Harlan,Unleaded,15.72,3.95,62.09
+2026-11-04,06:54,8126,S. Lindqvist,VAN-03,Highway 9 Fuel,Ketterman,Unleaded,15.72,4.04,63.51
+2026-11-04,08:11,2945,D. Whitfield,TRK-02,Gas-N-Go 7,Delmore,Diesel,18.19,6.15,111.87
+2026-11-05,10:03,3358,A. Maretti,VAN-04,Highway 9 Fuel,Ketterman,Unleaded,23.64,3.94,93.14
+2026-11-05,10:04,6031,R. Calloway,TRK-01,FuelMart 112,Ketterman,Diesel,36.83,6.15,226.50
+2026-11-06,15:42,5903,J. Brauer,VAN-02,FuelMart 112,Ketterman,Unleaded,22.13,3.94,87.19
+2026-11-06,18:25,7284,C. Prentiss,VAN-05,Highway 9 Fuel,Ketterman,Unleaded,14.46,3.95,57.12
+2026-11-09,11:30,2945,D. Whitfield,TRK-02,FuelMart 112,Ketterman,Diesel,19.35,6.07,117.45
+2026-11-09,13:45,9170,M. Easley,PU-01,FuelMart 112,Ketterman,Unleaded,14.24,4.05,57.67
+2026-11-09,16:30,8126,S. Lindqvist,VAN-03,TruStop 41,Delmore,Unleaded,18.01,4.14,74.56
+2026-11-09,17:07,4417,T. Okafor,VAN-01,FuelMart 112,Ketterman,Unleaded,21.46,4.16,89.27
+2026-11-11,06:54,6031,R. Calloway,TRK-01,MilePost Fuel,Ravel Junction,Diesel,35.72,6.09,217.53
+2026-11-11,13:17,9170,M. Easley,PU-01,MilePost Fuel,Ravel Junction,Unleaded,17.73,4.13,73.22
+2026-11-12,09:09,5903,J. Brauer,VAN-02,TruStop 41,Delmore,Unleaded,20.98,3.98,83.50
+2026-11-13,10:59,7284,C. Prentiss,VAN-05,FuelMart 112,Ketterman,Unleaded,21.74,3.97,86.31

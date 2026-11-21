@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fuel Card Auditor — the prompts</title>
+<style>body{background:#242B33;color:#E8EBEE;font:15px/1.5 "Segoe UI",system-ui,sans-serif;margin:0;padding:24px}
+pre{max-width:900px;margin:0 auto;white-space:pre-wrap;background:#2D3640;border:1px solid #3E4A57;
+border-radius:10px;padding:24px;font:13.5px/1.55 ui-monospace,Menlo,monospace}</style></head>
+<body><pre>THE FUEL CARD AUDITOR — the three prompts, exactly as used in the episode
+(Build It With AI — EP36. Sample fleet is fictional.)
+
+=========================================================================
+PROMPT 1 — the first ask (produces draft one, v1_engine.js, bugs preserved)
+=========================================================================
+Here are two files from my plumbing company: a vehicle list (id, fuel type,
+tank size in gallons, whether it works weekends) and fourteen months of fuel
+card transactions (date, time, card, driver, vehicle, merchant, city, product,
+gallons, price per gallon, amount). Build me a single-file web page where I
+paste both files and it tells me how much we spent on fuel and which fills
+look suspicious — which cards I should be worried about. Make it look like a
+proper dashboard.
+
+=========================================================================
+PROMPT 2 — the law (produces draft two, v2_engine.js, quiet policies preserved)
+=========================================================================
+Rebuild it under these rules, none of them optional:
+- A row is ACCEPTED only if it has exactly 11 columns; the date is a real
+  calendar date (a February 30th is refused by name, never rolled forward);
+  the time is a valid HH:MM; the product is one of Unleaded, Midgrade,
+  Premium, Diesel; gallons, price and amount are plain positive numbers with
+  at most two decimals (a minus sign is refused, never interpreted); and the
+  vehicle appears in the vehicle list. Everything else is REFUSED: counted,
+  listed with its line number and reason, and kept out of every total.
+- No clock: &quot;now&quot; is the latest accepted date in the file. The page must give
+  the same answer next month.
+- Work in whole cents. Round once, at display time.
+- Flags, each one named on the row it marks:
+  OVERFILL — more gallons than the vehicle&#x27;s tank holds (plus a tolerance
+  dial: 0, 5 or 10 percent).
+  DOUBLE FILL — the same card fills twice within the window dial (2, 4, 8 or
+  24 hours, rolling across midnight), and the two fills together exceed the
+  first vehicle&#x27;s tank. Both rows are flagged.
+  WRONG GRADE — a diesel vehicle buying anything but Diesel, or a gasoline
+  vehicle buying anything but Unleaded.
+  OFF-DAY — a Saturday or Sunday fill on a vehicle marked weekday-only.
+  PRICE OUTLIER — a price per gallon more than the outlier dial (25, 50 or
+  75 percent) above the median for the same product in the same week and its
+  two neighbors, from this file alone; a thin pool falls back to the
+  product&#x27;s file-wide median.
+- The headline is QUESTIONED DOLLARS: the amounts of flagged fills, each
+  counted once, plus a by-card table, a by-month view, and the full flagged
+  list with line numbers.
+
+=========================================================================
+PROMPT 3 — the audit-proofing (produces the final page, index.html)
+=========================================================================
+Now make the page defend itself:
+- Before it renders a single number, rebuild the headline twice by different
+  routes (from the flagged rows, and from the per-card totals), re-add the
+  by-month bars against the headline, re-derive every count, and confirm
+  accepted plus refused equals every row in the file. If any of that
+  disagrees, the board goes dark and says so.
+- If more than one row in ten is refused, publish nothing: show only
+  DO NOT TAKE THIS TO A DRIVER and say how many rows failed. A file that
+  damaged cannot accuse anyone.
+- Build the calendar from scratch — the page must know February 2026 had 28
+  days without asking the machine.
+- State plainly on the page that a flag is a question, not a verdict.
+- No network calls of any kind. Everything runs in the browser.
+</pre></body></html>
