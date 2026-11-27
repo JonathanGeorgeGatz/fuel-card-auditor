@@ -3,158 +3,288 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fuel Card Auditor</title>
+<title>The Fuel Card Auditor</title>
+<meta name="description" content="Free, offline fuel card auditor: your vehicle list plus a fuel card export in, every fill worth a question priced out — overfills, double fills, wrong grade, off-day fills, price outliers.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23f4f0e6'/%3E%3Cpath d='M32 8C32 8 14 30 14 41a18 18 0 0 0 36 0C50 30 32 8 32 8z' fill='%239e2b17'/%3E%3Ctext x='32' y='50' font-family='Georgia,serif' font-size='22' font-weight='700' text-anchor='middle' fill='%23f4f0e6'%3EF%3C/text%3E%3C/svg%3E">
+<!-- IDENTITY: "Editorial Report" — newspaper investigation: serif nameplate + dateline, column rules, pull-numbers,
+     footnoted findings, ruled tables, a headline that rewrites itself from the result. (11-27 identity rule) -->
 <style>
-  :root{
-    --bg:#242B33; --panel:#2D3640; --panel2:#333E4A; --ink:#E8EBEE; --dim:#9AA6B2;
-    --accent:#D96C1F; --accent-soft:#E89050; --line:#3E4A57; --good:#6FBF73; --bad:#E05252;
-  }
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--ink);
-       font:15px/1.45 "Avenir Next","Segoe UI",system-ui,sans-serif;padding:16px}
-  .wrap{max-width:1180px;margin:0 auto}
-  header{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;margin-bottom:14px}
-  h1{font-size:24px;margin:0;letter-spacing:.5px}
-  h1 b{color:var(--accent)}
-  .badge{font-size:11px;letter-spacing:1px;border:1px solid var(--line);color:var(--dim);
-         padding:3px 8px;border-radius:4px}
-  .cols{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-  @media(max-width:860px){.cols{grid-template-columns:1fr}}
-  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px}
-  .card h2{font-size:12px;letter-spacing:1.4px;text-transform:uppercase;color:var(--dim);
-           margin:0 0 8px}
-  textarea{width:100%;height:120px;background:#1C2228;color:var(--ink);border:1px solid var(--line);
-           border-radius:6px;font:12px/1.4 ui-monospace,Menlo,monospace;padding:8px;resize:vertical;
-           white-space:pre}
-  .controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}
-  select{background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:6px;
-         padding:6px 8px;font-size:14px}
-  label{font-size:12px;color:var(--dim)}
-  button{background:var(--accent);border:0;color:#171A1E;font-weight:700;font-size:15px;
-         padding:9px 20px;border-radius:7px;cursor:pointer}
-  button.ghost{background:var(--panel2);color:var(--ink);font-weight:500}
-  .tiles{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:14px 0}
-  @media(max-width:860px){.tiles{grid-template-columns:repeat(2,1fr)}}
-  .tile{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px}
-  .tile .v{font-size:26px;font-weight:700;margin-top:3px;max-width:100%;overflow:hidden}
-  .tile .v span{display:inline-block}
-  .tile.hot .v{color:var(--accent-soft)}
-  .tile .k{font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:var(--dim)}
-  table{width:100%;border-collapse:collapse;font-size:13px}
-  th{color:var(--dim);text-transform:uppercase;font-size:10.5px;letter-spacing:1px;text-align:left;
-     padding:5px 8px;border-bottom:1px solid var(--line)}
-  td{padding:5px 8px;border-bottom:1px solid #313B46}
-  td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
-  tr.hot td{color:var(--accent-soft)}
-  .bars{display:flex;align-items:flex-end;gap:5px;height:90px;margin-top:8px}
-  .bars .b{flex:1;background:var(--accent);opacity:.85;border-radius:3px 3px 0 0;min-height:2px}
-  .bars .b i{display:block;transform:translateY(100%);font-size:9px;color:var(--dim);
-             font-style:normal;text-align:center;padding-top:3px}
-  .flagbar{display:flex;height:20px;border-radius:5px;overflow:hidden;margin:8px 0 4px}
-  .flagbar div{height:100%}
-  .legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;color:var(--dim);margin-top:6px}
-  .legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;
-            font-style:normal}
-  #banner{display:none;background:#3A2126;border:2px solid var(--bad);border-radius:10px;
-          padding:18px;margin:14px 0;text-align:center}
-  #banner .big{font-size:26px;font-weight:800;color:var(--bad);letter-spacing:1px}
-  #banner p{color:var(--ink);margin:8px 0 0}
-  #selfcheck{font-size:12px;color:var(--dim);margin-top:14px}
-  #selfcheck.ok::before{content:"✓ ";color:var(--good)}
-  #selfcheck.fail{color:var(--bad);font-weight:700}
-  .note{font-size:12px;color:var(--dim);margin-top:10px}
-  #results{display:none}
-  .refusals{font-size:12.5px;color:var(--dim)}
-  .refusals b{color:var(--ink)}
-  footer{margin-top:18px;font-size:11.5px;color:var(--dim)}
-  a{color:var(--accent-soft)}
+:root{
+  --paper:#f4f0e6; --paper-2:#ebe5d7; --ink:#1a1714; --mute:#5d564d; --dim:#857c70; --hair:#cdc4b2; --rule:#1a1714;
+  --accent:#9e2b17; --accent-ink:#ffffff; --accent-soft:#f1dfd6;
+  --good:#2f6b3a; --bad:#a3201a; --warn:#8a5a0c;
+  --f-rapid:#9e2b17; --f-over:#5e1410; --f-grade:#b0841f; --f-off:#45607e; --f-out:#5c7f74;
+  --serif:Charter,"Bitstream Charter","Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+  --sans:"Helvetica Neue",Helvetica,Arial,system-ui,sans-serif;
+  --m:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){
+  --paper:#1c1916; --paper-2:#25211d; --ink:#ece5d8; --mute:#b4aa9a; --dim:#877d6f; --hair:#3d3730; --rule:#ece5d8;
+  --accent:#e2705a; --accent-ink:#1c1916; --accent-soft:#3a221c;
+  --good:#7cc08a; --bad:#f07a6e; --warn:#e2b25a;
+  --f-rapid:#e2705a; --f-over:#f2a08f; --f-grade:#e2b25a; --f-off:#8fa9cc; --f-out:#8fc0b2;}}
+:root[data-theme=dark]{
+  --paper:#1c1916; --paper-2:#25211d; --ink:#ece5d8; --mute:#b4aa9a; --dim:#877d6f; --hair:#3d3730; --rule:#ece5d8;
+  --accent:#e2705a; --accent-ink:#1c1916; --accent-soft:#3a221c;
+  --good:#7cc08a; --bad:#f07a6e; --warn:#e2b25a;
+  --f-rapid:#e2705a; --f-over:#f2a08f; --f-grade:#e2b25a; --f-off:#8fa9cc; --f-out:#8fc0b2;}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 var(--serif);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.page{max-width:1160px;margin:0 auto;padding:0 18px}
+@media(min-width:760px){.page{padding:0 32px}}
+.sc{font:700 11.5px var(--sans);letter-spacing:.14em;text-transform:uppercase}
+/* masthead */
+.topline{display:flex;align-items:center;gap:14px;padding:10px 0;border-bottom:1px solid var(--hair);flex-wrap:wrap}
+.topline .sp{flex:1}
+.topline a{text-decoration:none;color:var(--mute)} .topline a:hover{color:var(--ink);text-decoration:underline}
+.offline{color:var(--good)}
+.tbtn{appearance:none;background:transparent;border:1px solid var(--hair);color:var(--ink);font:700 13px var(--sans);padding:4px 10px;cursor:pointer;border-radius:2px}
+@media(max-width:620px){.hide-s{display:none}}
+.nameplate{text-align:center;padding:22px 0 12px}
+.nameplate .np{font:900 clamp(38px,7.4vw,84px)/.95 var(--serif);letter-spacing:-.02em;margin:0;display:inline-flex;align-items:center;gap:.22em}
+.nameplate .np svg{width:.62em;height:.62em;flex:none}
+.nameplate .motto{font:italic 15px var(--serif);color:var(--mute);margin-top:8px}
+.dateline{display:flex;justify-content:space-between;gap:12px;border-top:3px double var(--rule);border-bottom:1px solid var(--rule);padding:7px 0;flex-wrap:wrap;color:var(--ink)}
+.dateline span{white-space:nowrap}
+@media(max-width:620px){.dateline .mid{display:none}}
+/* layout */
+.edition{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+@media(max-width:959px){.desk{order:-1;border-bottom:3px double var(--rule);padding-bottom:18px}}
+@media(min-width:960px){.edition{grid-template-columns:minmax(0,1fr) 330px}.desk{border-left:1px solid var(--hair);padding-left:28px;margin-left:28px}}
+.story{padding-top:22px;min-width:0}
+.kicker{color:var(--accent)}
+h2.hed{font:800 clamp(30px,4.6vw,54px)/1.04 var(--serif);letter-spacing:-.022em;margin:8px 0 12px}
+.dek{font:italic 20px/1.45 var(--serif);color:var(--mute);margin:0 0 14px;max-width:44ch}
+.byline{color:var(--dim);border-top:1px solid var(--hair);padding-top:8px}
+.lede{column-gap:28px;column-rule:1px solid var(--hair);margin-top:16px}
+@media(min-width:760px){.lede{columns:2}}
+.lede p{margin:0 0 12px}
+.lede p:first-child::first-letter{float:left;font:900 64px/.8 var(--serif);padding:6px 8px 0 0;color:var(--accent)}
+/* desk */
+.desk{padding-top:22px}
+.desk h3{margin:0 0 4px;font:800 20px var(--serif)}
+.desk .sub{color:var(--mute);font-size:15px;margin:0 0 14px}
+.drop{position:relative;display:block;border-top:2px solid var(--rule);padding:12px 0 12px;cursor:pointer}
+.drop+.drop{border-top:1px solid var(--hair)}
+.drop .no{font:900 30px/1 var(--serif);color:var(--accent);float:left;width:36px}
+.drop strong{display:block;font:700 16px var(--serif)}
+.drop .hint{color:var(--mute);font-size:14px;display:block}
+.drop .cols{font:12px var(--m);color:var(--dim);display:block;margin-top:2px;overflow-wrap:anywhere}
+.drop .state{font:700 12.5px var(--sans);color:var(--good);display:block;margin-top:3px}
+.drop .state:empty{display:none}
+.drop input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.drop:hover strong,.drop.over strong{color:var(--accent);text-decoration:underline}
+.drop.over{background:var(--accent-soft)}
+.drop:focus-within{outline:2px solid var(--accent);outline-offset:2px}
+details.paste{border-top:1px solid var(--hair);padding:8px 0}
+details.paste summary{cursor:pointer;color:var(--mute);font:700 12px var(--sans);letter-spacing:.1em;text-transform:uppercase}
+details.paste label{display:block;font:700 11px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin-top:10px}
+textarea{width:100%;height:96px;background:var(--paper-2);color:var(--ink);border:1px solid var(--hair);border-radius:2px;font:12px/1.4 var(--m);padding:8px;resize:vertical;white-space:pre}
+.dials{border-top:2px solid var(--rule);margin-top:6px;padding-top:6px}
+.dial{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:7px 0;border-bottom:1px dotted var(--hair)}
+.dial label{font-size:15px}
+.dial .u{color:var(--dim);font-size:13px;margin-left:4px}
+.dial select{font:700 15px var(--serif);color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--rule);border-radius:0;padding:2px 16px 2px 2px;cursor:pointer;-webkit-appearance:none;appearance:none;
+  background-image:linear-gradient(45deg,transparent 50%,var(--ink) 50%),linear-gradient(135deg,var(--ink) 50%,transparent 50%);background-position:calc(100% - 7px) 60%,calc(100% - 3px) 60%;background-size:4px 4px;background-repeat:no-repeat}
+.dial select option{color:#111;background:#fff}
+.btns{display:grid;gap:8px;margin-top:14px}
+.btn{appearance:none;border:1px solid var(--rule);border-radius:2px;background:transparent;color:var(--ink);font:700 13px var(--sans);letter-spacing:.1em;text-transform:uppercase;padding:11px 14px;cursor:pointer}
+.btn.primary{background:var(--ink);color:var(--paper)}
+.btn.primary:hover{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn:hover{border-color:var(--accent)}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.btns .two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.btns .two .btn{letter-spacing:.05em;padding:11px 6px}
+.samplenote{color:var(--dim);font:italic 14px var(--serif);text-align:center}
+.notes{margin:20px 0 0;padding:12px 0 0;border-top:2px solid var(--rule);list-style:none;counter-reset:n}
+.notes li{counter-increment:n;font-size:14.5px;color:var(--mute);padding:4px 0 4px 24px;position:relative}
+.notes li::before{content:counter(n);position:absolute;left:0;top:3px;font:800 13px var(--serif);color:var(--accent)}
+.notes b{color:var(--ink)}
+/* results */
+#banner{display:none;margin:22px 0 6px;border-top:4px solid var(--bad);border-bottom:1px solid var(--bad);padding:12px 0 14px}
+#banner .lbl{color:var(--bad)}
+#banner .big{font:900 clamp(26px,4vw,40px)/1.05 var(--serif);color:var(--bad);margin:6px 0 4px;letter-spacing:-.01em}
+#banner p{margin:4px 0 0;font-size:17px}
+#results{display:none}
+.pulls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:2px solid var(--rule);border-bottom:1px solid var(--rule);margin:22px 0 8px}
+@media(min-width:760px){.pulls{grid-template-columns:1.25fr 1fr .8fr 1.3fr .75fr}}
+.pull{padding:12px 14px 12px 0;min-width:0}
+.pull+.pull{padding-left:14px;border-left:1px solid var(--hair)}
+@media(max-width:759px){.pull:nth-child(odd){border-left:0;padding-left:0}.pull{border-bottom:1px solid var(--hair)}.pull:last-child{border-bottom:0}}
+.pull .k{color:var(--dim)}
+.pull .v{font:800 clamp(22px,2.5vw,32px)/1.1 var(--serif);letter-spacing:-.02em;margin-top:4px;font-variant-numeric:lining-nums tabular-nums;white-space:nowrap}
+.pull.hot .v{color:var(--accent)}
+.sec{display:flex;align-items:baseline;gap:12px;border-top:2px solid var(--rule);margin:30px 0 8px;padding-top:6px}
+.sec h3{margin:0;font:800 22px var(--serif);letter-spacing:-.01em}
+.sec .aside{margin-left:auto;color:var(--dim);font:italic 14px var(--serif);text-align:right}
+@media(max-width:620px){.sec{flex-wrap:wrap}.sec .aside{margin-left:0;text-align:left;width:100%}}
+/* signature: fill-up strips */
+.strips{margin-top:4px}
+.strip{display:grid;grid-template-columns:150px minmax(0,1fr) 120px;gap:14px;align-items:center;padding:7px 0;border-bottom:1px dotted var(--hair)}
+.strip .who{font:700 14.5px var(--serif);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.strip .who small{display:block;font:400 12.5px var(--sans);color:var(--dim);overflow:hidden;text-overflow:ellipsis}
+.strip svg{width:100%;height:30px;display:block}
+.strip .amt{text-align:right;font:700 14px var(--serif);font-variant-numeric:tabular-nums;white-space:nowrap}
+.strip .amt.hot{color:var(--accent)}
+.axis{display:grid;grid-template-columns:150px minmax(0,1fr) 120px;gap:14px;color:var(--dim);font:11px var(--sans);letter-spacing:.06em;padding-top:4px}
+.axis div{display:flex;justify-content:space-between}
+@media(max-width:620px){.strip,.axis{grid-template-columns:minmax(0,1fr) auto}.strip svg{grid-column:1/-1;grid-row:2}.axis div{grid-column:1/-1}.axis>span{display:none}}
+.cols2{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+@media(min-width:860px){.cols2{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.cols2>div+div{border-left:1px solid var(--hair);padding-left:24px;margin-left:24px}}
+.tbl{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:lining-nums tabular-nums}
+th{text-align:left;font:700 11px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--dim);padding:7px 10px 7px 0;border-bottom:1px solid var(--rule);white-space:nowrap}
+td{padding:7px 10px 7px 0;border-bottom:1px solid var(--hair);white-space:nowrap}
+td.num,th.num{text-align:right}
+tr.hot td{color:var(--accent);font-weight:700}
+tbody tr:hover td{background:var(--paper-2)}
+.fn{font:700 11px var(--sans);color:var(--accent);vertical-align:super;margin-right:3px}
+.flagbar{display:flex;height:14px;margin:10px 0 8px;gap:2px}
+.flagbar div{height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;color:var(--mute)}
+.legend i{display:inline-block;width:10px;height:10px;margin-right:6px;vertical-align:0}
+.bars{display:flex;align-items:flex-end;gap:5px;height:118px;border-bottom:1px solid var(--rule);padding-top:10px;margin-top:6px}
+.bars .b{flex:1;background:var(--accent);position:relative;min-width:6px}
+.bars .b i{position:absolute;bottom:-20px;left:50%;transform:translateX(-50%);font:10.5px var(--sans);font-style:normal;color:var(--dim);white-space:nowrap}
+.bars .b:nth-child(even) i{display:none}
+.monthsgap{height:24px}
+.flagscroll{max-height:420px;overflow:auto}
+.refusals{font-size:15px;color:var(--mute);columns:1;column-gap:28px;column-rule:1px solid var(--hair)}
+@media(min-width:760px){.refusals{columns:2}}
+.refusals b{color:var(--ink)}
+#selfcheck{font:italic 15px var(--serif);color:var(--mute);margin-top:18px;border-top:1px solid var(--hair);padding-top:8px}
+#selfcheck.ok::before{content:"Fact-checked — ";font-style:normal;font-weight:700;color:var(--good)}
+#selfcheck.fail{color:var(--bad);font-weight:700;font-style:normal}
+.quote{font:italic 22px/1.4 var(--serif);border-left:4px solid var(--accent);padding:4px 0 4px 18px;margin:26px 0 0;color:var(--ink);max-width:52ch}
+.quote small{display:block;font:400 13px var(--sans);color:var(--dim);margin-top:6px;font-style:normal}
+.empty{margin-top:22px;border-top:1px solid var(--hair);padding-top:14px;color:var(--mute)}
+footer{margin-top:44px;border-top:3px double var(--rule);padding:14px 0 48px;color:var(--mute);font-size:14px;display:grid;gap:6px}
+.hidden{display:none}
+.fade{animation:fade .5s ease both}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media print{.topline,.desk,details,footer a,.tbtn{display:none!important}.edition{grid-template-columns:1fr} body{background:#fff;color:#000}.flagscroll{max-height:none;overflow:visible}}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <h1>FUEL CARD <b>AUDITOR</b></h1>
-    <span class="badge">SIMULATED DATA — Bellhaven Plumbing &amp; Heating is fictional</span>
-    <span class="badge">RUNS ENTIRELY IN YOUR BROWSER — NOTHING IS UPLOADED</span>
+<div class="page">
+  <div class="topline sc">
+    <span>Build It With AI · Episode 36 · free tool</span>
+    <span class="offline hide-s">● runs offline — nothing is uploaded</span>
+    <span class="sp"></span>
+    <a href="https://jonathangeorgegatz.github.io/tools/" target="_blank" rel="noopener">More free tools</a>
+    <button class="tbtn" id="theme" aria-label="Toggle dark mode">◐</button>
+  </div>
+  <header class="nameplate">
+    <h1 class="np"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2s-7 8.6-7 13a7 7 0 0 0 14 0c0-4.4-7-13-7-13z" fill="var(--accent)"/></svg>The Fuel Card Auditor</h1>
+    <div class="motto">“A flag is a question, not a verdict.”</div>
   </header>
+  <div class="dateline sc"><span>Fleet edition · Vol. 36</span><span class="mid">Window &amp; clock come from your file</span><span id="dl_date">Awaiting your export</span></div>
 
-  <div class="cols">
-    <div class="card">
-      <h2>1 · Vehicle list (id, fuel, tank, weekend)</h2>
-      <textarea id="vin" spellcheck="false"></textarea>
-    </div>
-    <div class="card">
-      <h2>2 · Fuel card export (one row per fill)</h2>
-      <textarea id="fin" spellcheck="false"></textarea>
-    </div>
-  </div>
+  <div class="edition">
+    <article class="story" id="story">
+      <div class="sc kicker" id="kicker">The investigation</div>
+      <h2 class="hed" id="hed">Hand over the fuel card export. We’ll show you which fills don’t add up.</h2>
+      <p class="dek" id="dek">Overfills bigger than the tank, two fills on one card minutes apart, the wrong grade, weekend fills on weekday vans, and prices far off the week’s own median — each one priced, footnoted, and left for you to ask about.</p>
+      <div class="byline sc">By the Fuel Card Auditor · reads your files, changes nothing</div>
 
-  <div class="controls">
-    <button id="run">Audit the file</button>
-    <button id="sample" class="ghost">Load the sample fleet</button>
-    <label>Double-fill window
-      <select id="win"><option>2</option><option>4</option><option selected>8</option><option>24</option></select> h</label>
-    <label>Overfill tolerance
-      <select id="tol"><option selected>0</option><option>5</option><option>10</option></select> %</label>
-    <label>Price outlier over
-      <select id="pct"><option selected>25</option><option>50</option><option>75</option></select> % of 3-week median</label>
-  </div>
-
-  <div id="banner">
-    <div class="big">DO NOT TAKE THIS TO A DRIVER</div>
-    <p id="bwhy"></p>
-  </div>
-
-  <div id="results">
-    <div class="tiles">
-      <div class="tile hot"><div class="k">Questioned dollars</div><div class="v"><span id="t_q"></span></div></div>
-      <div class="tile"><div class="k">Flagged fills</div><div class="v"><span id="t_f"></span></div></div>
-      <div class="tile"><div class="k">Share of spend</div><div class="v"><span id="t_pc"></span></div></div>
-      <div class="tile"><div class="k">Accepted spend</div><div class="v"><span id="t_s"></span></div></div>
-      <div class="tile"><div class="k">Refused rows</div><div class="v"><span id="t_r"></span></div></div>
-    </div>
-
-    <div class="cols">
-      <div class="card">
-        <h2>Questioned dollars by card</h2>
-        <table id="cards"><thead><tr><th>Card</th><th class="num">Fills</th>
-          <th class="num">Spend</th><th class="num">Flagged</th><th class="num">Questioned</th></tr></thead>
-          <tbody></tbody></table>
+      <div class="empty" id="empty">
+        <div class="lede">
+          <p>Every fleet’s fuel card statement is a long column of small numbers that nobody reads twice. This page reads it once, carefully, against the list of vehicles you actually run — tank size, fuel type, and whether the truck is supposed to be out on a Saturday.</p>
+          <p>Drop your two files into the desk on the right, or press <b>Try the sample business</b> to read the case of Bellhaven Plumbing &amp; Heating, a fictional eight-vehicle fleet with fourteen months of fills.</p>
+        </div>
       </div>
-      <div class="card">
-        <h2>What the flags are</h2>
-        <div class="flagbar" id="fbar"></div>
-        <div class="legend" id="fleg"></div>
-        <h2 style="margin-top:14px">Questioned dollars by month</h2>
-        <div class="bars" id="months"></div>
+
+      <div id="banner" role="alert">
+        <div class="sc lbl">Editor’s note</div>
+        <div class="big">DO NOT TAKE THIS TO A DRIVER</div>
+        <p id="bwhy"></p>
       </div>
-    </div>
 
-    <div class="card" style="margin-top:12px">
-      <h2>Every flagged fill</h2>
-      <div style="max-height:300px;overflow:auto">
-      <table id="flags"><thead><tr><th>Line</th><th>Date</th><th>Card</th><th>Vehicle</th>
-        <th>Product</th><th class="num">Gal</th><th class="num">$/gal</th><th class="num">Amount</th>
-        <th>Flags</th></tr></thead><tbody></tbody></table>
+      <div id="results">
+        <div class="pulls">
+          <div class="pull hot"><div class="k sc">Questioned dollars</div><div class="v"><span id="t_q"></span></div></div>
+          <div class="pull"><div class="k sc">Flagged fills</div><div class="v"><span id="t_f"></span></div></div>
+          <div class="pull"><div class="k sc">Share of spend</div><div class="v"><span id="t_pc"></span></div></div>
+          <div class="pull"><div class="k sc">Accepted spend</div><div class="v"><span id="t_s"></span></div></div>
+          <div class="pull"><div class="k sc">Refused rows</div><div class="v"><span id="t_r"></span></div></div>
+        </div>
+
+        <div class="sec"><h3>The fill-ups, vehicle by vehicle</h3><span class="aside">every tick is one fill · red ticks are questioned</span></div>
+        <div class="strips" id="strips"></div>
+
+        <div class="cols2">
+          <div>
+            <div class="sec"><h3>Questioned, by card</h3></div>
+            <div class="tbl"><table id="cards"><thead><tr><th>Card</th><th class="num">Fills</th>
+              <th class="num">Spend</th><th class="num">Flagged</th><th class="num">Questioned</th></tr></thead>
+              <tbody></tbody></table></div>
+          </div>
+          <div>
+            <div class="sec"><h3>What the flags are</h3></div>
+            <div class="flagbar" id="fbar"></div>
+            <div class="legend" id="fleg"></div>
+            <div class="sec" style="margin-top:22px"><h3>Questioned, by month</h3></div>
+            <div class="bars" id="months"></div><div class="monthsgap"></div>
+          </div>
+        </div>
+
+        <div class="sec"><h3>Every flagged fill</h3><span class="aside">footnoted by line in your file</span></div>
+        <div class="flagscroll tbl">
+          <table id="flags"><thead><tr><th>Line</th><th>Date</th><th>Card</th><th>Vehicle</th>
+            <th>Product</th><th class="num">Gal</th><th class="num">$/gal</th><th class="num">Amount</th>
+            <th>Flags</th></tr></thead><tbody></tbody></table>
+        </div>
+
+        <div class="sec"><h3>Rows it refused</h3><span class="aside">counted, listed, never totaled</span></div>
+        <div class="refusals" id="refusals"></div>
+
+        <div id="selfcheck"></div>
+        <p class="quote">A flag is a question, not a verdict. Pumps mis-post, crews split fills into cans for small equipment, and an attendant can key the wrong grade. Ask the person before you believe the page.<small>— the auditor’s standing correction</small></p>
       </div>
-    </div>
+    </article>
 
-    <div class="card" style="margin-top:12px">
-      <h2>Refused rows (counted, listed, never totaled)</h2>
-      <div class="refusals" id="refusals"></div>
-    </div>
-
-    <div id="selfcheck"></div>
-    <p class="note">A flag is a question, not a verdict. Pumps mis-post, crews split fills into
-    cans for small equipment, and an attendant can key the wrong grade. Ask the person before you
-    believe the page.</p>
+    <aside class="desk" id="desk">
+      <h3>The desk</h3>
+      <p class="sub">File your two exports. They’re read right here in your browser.</p>
+      <label class="drop" id="dropv"><input type="file" id="filev" accept=".csv,text/csv,text/plain" aria-label="Choose your vehicle list CSV">
+        <span class="no">1</span><strong>Vehicle list (CSV)</strong><span class="hint">Drop the file or tap to choose.</span>
+        <span class="cols">Vehicle, Name, Fuel, TankGal, WeekendOK</span><span class="state" id="statev"></span></label>
+      <label class="drop" id="dropf"><input type="file" id="filef" accept=".csv,text/csv,text/plain" aria-label="Choose your fuel card export CSV">
+        <span class="no">2</span><strong>Fuel card export (CSV)</strong><span class="hint">One row per fill.</span>
+        <span class="cols">Date, Time, Card, Driver, Vehicle, Merchant, City, Product, Gallons, PricePerGal, Amount</span><span class="state" id="statef"></span></label>
+      <details class="paste"><summary>Or paste the text instead</summary>
+        <label for="vin">1 · Vehicle list</label><textarea id="vin" spellcheck="false"></textarea>
+        <label for="fin">2 · Fuel card export</label><textarea id="fin" spellcheck="false"></textarea>
+      </details>
+      <div class="dials">
+        <div class="dial"><label for="win">Double-fill window</label><span><select id="win"><option>2</option><option>4</option><option selected>8</option><option>24</option></select><span class="u">h</span></span></div>
+        <div class="dial"><label for="tol">Overfill tolerance</label><span><select id="tol"><option selected>0</option><option>5</option><option>10</option></select><span class="u">%</span></span></div>
+        <div class="dial"><label for="pct">Price outlier over</label><span><select id="pct"><option selected>25</option><option>50</option><option>75</option></select><span class="u">% of 3-wk median</span></span></div>
+      </div>
+      <div class="btns">
+        <button class="btn primary" id="sample">Try the sample business</button>
+        <div class="samplenote">Bellhaven Plumbing &amp; Heating · fictional</div>
+        <button class="btn" id="run">Audit the file</button>
+        <div class="two"><button class="btn" id="csv" disabled>Findings CSV</button><button class="btn" id="print" disabled>Print</button></div>
+      </div>
+      <ol class="notes" aria-label="What it checks">
+        <li><b>Overfill</b> — more gallons than the tank holds</li>
+        <li><b>Double fill</b> — one card, twice, inside the window</li>
+        <li><b>Wrong grade</b> — diesel in a gas van, premium for regular</li>
+        <li><b>Off-day</b> — weekend fills on weekday-only vehicles</li>
+        <li><b>Price outlier</b> — far above that week’s own median</li>
+      </ol>
+    </aside>
   </div>
 
-  <footer>Built on the show “Build It With AI”. Window and clock come from the file itself —
-  the page never reads your computer’s date. Sample fleet is fictional (@example.com era rules:
-  no real people, no real businesses).</footer>
+  <footer>
+    <div>Built on the show <a href="https://www.youtube.com/@jonathangatz" target="_blank" rel="noopener">Build It With AI</a>. Window and clock come from the file itself — the page never reads your computer’s date. It reads your files and changes nothing.</div>
+    <div>Sample fleet is fictional (Bellhaven Plumbing &amp; Heating; no real people, no real businesses). Not accounting, tax or legal advice. · <a href="https://jonathangeorgegatz.github.io/tools/" target="_blank" rel="noopener">All the free tools</a></div>
+  </footer>
 </div>
-
 <script>
 /* EP36 Fuel Card Auditor — the page's engine (v3, the final law).
    Same clauses as checker.py, implemented independently for the page.
@@ -356,10 +486,14 @@ var SAMPLE_FUEL = "Date,Time,Card,Driver,Vehicle,Merchant,City,Product,Gallons,P
   var $ = function(id){ return document.getElementById(id); };
   function dollars(c){ return "$" + (c/100).toLocaleString("en-US",
     {minimumFractionDigits:2, maximumFractionDigits:2}); }
-  var FLAG_COLORS = { RAPID:"#D96C1F", OVERFILL:"#E05252", GRADE:"#C9A227",
-                      OFFDAY:"#7D8FD9", OUTLIER:"#5FB0A4" };
+  function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];}); }
+  var FLAG_COLORS = { RAPID:"var(--f-rapid)", OVERFILL:"var(--f-over)", GRADE:"var(--f-grade)",
+                      OFFDAY:"var(--f-off)", OUTLIER:"var(--f-out)" };
   var FLAG_NAMES = { RAPID:"double fill", OVERFILL:"overfill", GRADE:"wrong grade",
                      OFFDAY:"off-day", OUTLIER:"price outlier" };
+  var MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+  function longDate(d){ var p=d.split("-"); return MONTHS[+p[1]-1]+" "+(+p[2])+", "+p[0]; }
+  function dayNum(d){ var p=d.split("-"); return Date.UTC(+p[0],+p[1]-1,+p[2])/864e5; }
 
   function selfCheck(r){
     // the headline, rebuilt by different hands: rows -> cards -> headline
@@ -386,8 +520,63 @@ var SAMPLE_FUEL = "Date,Time,Card,Driver,Vehicle,Merchant,City,Product,Gallons,P
              "counts re-derived, every row accounted for" };
   }
 
+  function vehicleNames(){
+    var m = {}, lines = $("vin").value.split(/\r?\n/);
+    for (var i=1;i<lines.length;i++){ var c=lines[i].split(","); if (c.length>1 && c[0]) m[c[0].trim()] = (c[1]||"").trim(); }
+    return m;
+  }
+  function headline(r){
+    if (r.untrusted){
+      $("kicker").textContent = "Correction";
+      $("hed").textContent = "This file is too damaged to accuse anyone.";
+      $("dek").textContent = r.refused + " of " + r.total_rows + " rows could not be read, so no fill is questioned and no total is printed. Fix the export and file it again.";
+      $("dl_date").textContent = "Edition withheld";
+      return;
+    }
+    var cardsN = Object.keys(r.cards).length, hero = null, maxQ = 0;
+    Object.keys(r.cards).forEach(function(k){ if (r.cards[k].questioned_c > maxQ){ maxQ = r.cards[k].questioned_c; hero = k; } });
+    var share = r.spend_c ? (Math.round(r.questioned_c*1000/r.spend_c)/10).toFixed(1) + "%" : "0%";
+    $("kicker").textContent = "The investigation";
+    if (!r.flagged_rows){
+      $("hed").textContent = "Every one of " + r.accepted + " fills checks out.";
+    } else {
+      $("hed").textContent = r.flagged_rows + " of " + r.accepted + " fills don’t add up — " + dollars(r.questioned_c) + " questioned.";
+    }
+    $("dek").textContent = "Across " + cardsN + " card" + (cardsN===1?"":"s") + (r.first ? " from " + longDate(r.first) + " to " + longDate(r.now) : "") +
+      ", " + share + " of accepted spend is worth a conversation" + (hero ? "; the largest share sits on card •" + hero + "." : ".");
+    $("dl_date").textContent = r.now ? "Through " + longDate(r.now) : "No dated rows";
+  }
+  function strips(r){
+    var box = $("strips"); box.innerHTML = "";
+    var rows = r._accepted; if (!rows.length || !r.first) return;
+    var d0 = dayNum(r.first), d1 = dayNum(r.now), span = Math.max(1, d1 - d0);
+    var names = vehicleNames(), byV = {};
+    rows.forEach(function(t){ var v = byV[t.vehicle] = byV[t.vehicle] || {fills:[], q:0, n:0};
+      v.fills.push(t); if (t.flags.length){ v.q += t.amt_c; v.n++; } });
+    Object.keys(byV).sort(function(a,b){ return byV[b].q - byV[a].q || (a<b?-1:1); }).forEach(function(k){
+      var v = byV[k], svg = '<svg viewBox="0 0 1000 30" preserveAspectRatio="none" role="img" aria-label="' + esc(k) + ': ' + v.fills.length + ' fills, ' + v.n + ' questioned">' +
+        '<line x1="0" y1="15" x2="1000" y2="15" stroke="var(--hair)" stroke-width="1" vector-effect="non-scaling-stroke"/>';
+      v.fills.forEach(function(t){ if (t.flags.length) return; var x = ((dayNum(t.date)-d0)/span*996+2).toFixed(1);
+        svg += '<rect x="'+x+'" y="9" width="2" height="12" fill="var(--dim)" opacity=".55"/>'; });
+      v.fills.forEach(function(t){ if (!t.flags.length) return; var x = ((dayNum(t.date)-d0)/span*994+1).toFixed(1);
+        svg += '<rect x="'+x+'" y="1" width="5" height="28" fill="var(--accent)"><title>line ' + t.line + ' · ' + t.date + ' · ' + dollars(t.amt_c) + '</title></rect>'; });
+      svg += "</svg>";
+      var d = document.createElement("div"); d.className = "strip";
+      d.innerHTML = '<div class="who">' + esc(k) + '<small>' + esc(names[k] || (v.fills.length + " fills")) + '</small></div>' + svg +
+        '<div class="amt' + (v.q ? " hot" : "") + '">' + (v.q ? dollars(v.q) + '<br><small style="font-weight:400;color:var(--dim)">' + v.n + ' of ' + v.fills.length + ' fills</small>' : '<span style="color:var(--dim);font-weight:400;font-style:italic">clean · ' + v.fills.length + ' fills</span>') + '</div>';
+      box.appendChild(d);
+    });
+    var ax = document.createElement("div"); ax.className = "axis";
+    var mid = new Date((d0 + span/2)*864e5).toISOString().slice(0,10);
+    ax.innerHTML = '<span></span><div><span>' + r.first.slice(0,7) + '</span><span>' + mid.slice(0,7) + '</span><span>' + r.now.slice(0,7) + '</span></div><span></span>';
+    box.appendChild(ax);
+  }
+
   function render(r){
     var banner = $("banner"), results = $("results");
+    $("empty").classList.add("hidden");
+    $("csv").disabled = $("print").disabled = false;
+    headline(r);
     if (r.untrusted){
       results.style.display = "none";
       banner.style.display = "block";
@@ -405,6 +594,7 @@ var SAMPLE_FUEL = "Date,Time,Card,Driver,Vehicle,Merchant,City,Product,Gallons,P
     if (!sc.ok){
       $("t_q").textContent = "—"; $("t_f").textContent = "—"; $("t_pc").textContent = "—";
       $("t_s").textContent = "—"; $("t_r").textContent = "—";
+      $("hed").textContent = "Self-check failed. Do not use this page.";
       return;
     }
     $("t_q").textContent = dollars(r.questioned_c);
@@ -413,6 +603,8 @@ var SAMPLE_FUEL = "Date,Time,Card,Driver,Vehicle,Merchant,City,Product,Gallons,P
       (Math.round(r.questioned_c*1000/r.spend_c)/10).toFixed(1) + "%" : "0%";
     $("t_s").textContent = dollars(r.spend_c);
     $("t_r").textContent = String(r.refused);
+
+    strips(r);
 
     var tb = $("cards").querySelector("tbody"); tb.innerHTML = "";
     var maxQ = 0, heroCard = null;
@@ -450,7 +642,7 @@ var SAMPLE_FUEL = "Date,Time,Card,Driver,Vehicle,Merchant,City,Product,Gallons,P
     Object.keys(r.months).forEach(function(k){ if (r.months[k] > maxM) maxM = r.months[k]; });
     Object.keys(r.months).sort().forEach(function(k){
       var b = document.createElement("div"); b.className = "b";
-      b.style.height = Math.max(2, Math.round(r.months[k]*86/maxM)) + "px";
+      b.style.height = Math.max(2, Math.round(r.months[k]*100/maxM)) + "px";
       b.title = k + ": " + dollars(r.months[k]);
       b.innerHTML = "<i>" + k.slice(2).replace("-","/") + "</i>";
       mo.appendChild(b);
@@ -459,9 +651,9 @@ var SAMPLE_FUEL = "Date,Time,Card,Driver,Vehicle,Merchant,City,Product,Gallons,P
     var ftb = $("flags").querySelector("tbody"); ftb.innerHTML = "";
     var byLine = {};
     r._accepted.forEach(function(t){ byLine[t.line] = t; });
-    r.flagged_lines.forEach(function(fl){
+    r.flagged_lines.forEach(function(fl, i){
       var t = byLine[fl[0]], tr = document.createElement("tr");
-      tr.innerHTML = "<td>" + t.line + "</td><td>" + t.date + " " + t.time + "</td><td>•" +
+      tr.innerHTML = "<td><span class='fn'>" + (i+1) + "</span>" + t.line + "</td><td>" + t.date + " " + t.time + "</td><td>•" +
         t.card + "</td><td>" + t.vehicle + "</td><td>" + t.product +
         "</td><td class='num'>" + (t.gal_h/100).toFixed(2) +
         "</td><td class='num'>" + (t.price_c/100).toFixed(2) +
@@ -476,6 +668,8 @@ var SAMPLE_FUEL = "Date,Time,Card,Driver,Vehicle,Merchant,City,Product,Gallons,P
       "none — every row parsed.";
   }
 
+  function jump(){ if (window.innerWidth < 960){ var s = $("story"); if (s && s.scrollIntoView)
+    s.scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block:"start"}); } }
   function runAudit(){
     var r = FuelAuditEngine.audit($("vin").value, $("fin").value, {
       window_hours: +$("win").value, overfill_tol: +$("tol").value,
@@ -483,10 +677,42 @@ var SAMPLE_FUEL = "Date,Time,Card,Driver,Vehicle,Merchant,City,Product,Gallons,P
     window.__lastResult = r;
     render(r);
   }
-  $("run").addEventListener("click", runAudit);
+  function rows(t){ return Math.max(0, t.trim().split(/\r?\n/).length - 1); }
+  function hook(input, drop, ta, state){
+    function read(f){ var rd = new FileReader(); rd.onload = function(){ $(ta).value = rd.result;
+      $(state).textContent = "✓ " + f.name + " · " + rows(rd.result) + " rows";
+      if ($("vin").value.trim() && $("fin").value.trim()){ runAudit(); jump(); } }; rd.readAsText(f); }
+    $(input).addEventListener("change", function(e){ var f = e.target.files[0]; if (f) read(f); });
+    ["dragenter","dragover"].forEach(function(ev){ $(drop).addEventListener(ev, function(e){ e.preventDefault(); $(drop).classList.add("over"); }); });
+    ["dragleave","drop"].forEach(function(ev){ $(drop).addEventListener(ev, function(e){ e.preventDefault(); $(drop).classList.remove("over"); }); });
+    $(drop).addEventListener("drop", function(e){ var f = e.dataTransfer && e.dataTransfer.files[0]; if (f) read(f); });
+  }
+  hook("filev","dropv","vin","statev"); hook("filef","dropf","fin","statef");
+  $("run").addEventListener("click", function(){ runAudit(); jump(); });
   $("sample").addEventListener("click", function(){
-    $("vin").value = SAMPLE_VEHICLES; $("fin").value = SAMPLE_FUEL; runAudit();
+    $("vin").value = SAMPLE_VEHICLES; $("fin").value = SAMPLE_FUEL;
+    $("statev").textContent = "✓ sample vehicles · " + rows(SAMPLE_VEHICLES) + " rows";
+    $("statef").textContent = "✓ sample fuel card export · " + rows(SAMPLE_FUEL) + " rows";
+    runAudit(); jump();
   });
+  ["win","tol","pct"].forEach(function(id){ $(id).addEventListener("change", function(){ if (window.__lastResult) runAudit(); }); });
+  $("csv").addEventListener("click", function(){
+    var r = window.__lastResult; if (!r) return;
+    var out = [["finding","line","date","time","card","vehicle","product","gallons","price_per_gal","amount"]];
+    if (!r.untrusted){
+      var byLine = {}; r._accepted.forEach(function(t){ byLine[t.line] = t; });
+      r.flagged_lines.forEach(function(fl){ var t = byLine[fl[0]];
+        out.push([fl[1].map(function(f){ return FLAG_NAMES[f]; }).join("; "), t.line, t.date, t.time, t.card, t.vehicle, t.product,
+          (t.gal_h/100).toFixed(2), (t.price_c/100).toFixed(2), (t.amt_c/100).toFixed(2)]); });
+    }
+    r.refusals.forEach(function(x){ out.push(["refused: " + x.why, x.line, "", "", "", "", "", "", "", ""]); });
+    var blob = new Blob([out.map(function(row){ return row.map(function(c){ return '"' + String(c).replace(/"/g,'""') + '"'; }).join(","); }).join("\n") + "\n"], {type:"text/csv"});
+    var a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "fuel-card-findings.csv";
+    document.body.appendChild(a); a.click(); a.remove();
+  });
+  $("print").addEventListener("click", function(){ window.print(); });
+  $("theme").addEventListener("click", function(){ var d = document.documentElement;
+    d.dataset.theme = (d.dataset.theme === "dark" || (!d.dataset.theme && matchMedia("(prefers-color-scheme: dark)").matches)) ? "light" : "dark"; });
   window.__runAudit = runAudit;
 })();
 </script>

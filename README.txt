@@ -8,7 +8,8 @@ on weekday vehicles, and prices far off the week's own median. Everything
 runs in your browser; nothing is uploaded anywhere.
 
 FILES
-  index.html        the Fuel Card Auditor (open in any browser, paste, audit)
+  index.html        the Fuel Card Auditor (open in any browser; drop in your two
+                    CSVs or press "Try the sample business")
   sample/fuel.csv       fourteen months of a FICTIONAL plumbing fleet
   sample/vehicles.csv   its eight vehicles
   v1_engine.js      draft one, bugs preserved exactly as the first prompt made it
